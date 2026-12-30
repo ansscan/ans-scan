@@ -16,7 +16,7 @@ android {
   compileSdk { version = release(37) { minorApiLevel = 0 } }
 
   defaultConfig {
-    applicationId = "com.ansscan.app.whciaj"
+    applicationId = "com.ansscan.app"
     minSdk = 24
     targetSdk = 37
     versionCode = 1
