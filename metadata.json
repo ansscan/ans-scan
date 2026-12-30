@@ -1,0 +1,8 @@
+{
+  "name": "Ans Scan",
+  "description": "A minimal native Android app that quickly scans multi-page documents using Google ML Kit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

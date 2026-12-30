@@ -1,0 +1,1641 @@
+<resources>
+    <string name="app_name">Ans scan</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_files">الملفات</string>
+    <string name="nav_tools">الأدوات</string>
+    <string name="nav_me">أنا</string>
+
+    <!-- Home Tab -->
+    <string name="recent_documents">الأخيرة</string>
+    <string name="view_all">عرض الكل</string>
+    <string name="tools_section_title">الأدوات</string>
+    <string name="tool_scan_document">مسح مستند</string>
+    <string name="tool_import_images">استيراد صور</string>
+    <string name="tool_id_card">مسح بطاقة</string>
+    <string name="tool_pdf_tools">أدوات PDF</string>
+    <string name="tool_new_folder">مجلد جديد</string>
+    <string name="tool_scan_document_desc">التقط صفحات مستند بالكاميرا عبر الماسح الذكي</string>
+    <string name="tool_import_images_desc">اختر صوراً من المعرض بدون إذن تخزين</string>
+    <string name="tool_id_card_desc">ادمج وجه البطاقة وظهرها في صفحة A4 واحدة</string>
+    <string name="tool_pdf_tools_desc">تصدير ومشاركة آخر مستند كملف PDF أو صور</string>
+    <string name="tool_new_folder_desc">نظّم مستنداتك داخل مجلدات مخصصة</string>
+    <string name="no_documents_for_pdf_tools">لا يوجد مستندات بعد لفتح أدوات PDF</string>
+
+    <!-- Home / Files shared -->
+    <string name="search_placeholder">ابحث عن مستند…</string>
+    <string name="clear_search">مسح البحث</string>
+    <string name="all_documents">كل المستندات</string>
+    <string name="new_folder">مجلد جديد</string>
+    <string name="scan_document">مسح مستند</string>
+    <string name="import_images">استيراد صور</string>
+    <string name="more_options">خيارات</string>
+    <string name="about_app">حول التطبيق</string>
+    <string name="storage_info">معلومات التخزين</string>
+    <string name="empty_library_title">لا توجد مستندات بعد</string>
+    <string name="empty_library_subtitle">اضغط على «مسح مستند» لالتقاط أو استيراد صفحاتك وحفظها بأمان على جهازك فقط.</string>
+    <string name="empty_folder_title">هذا المجلد فارغ</string>
+    <string name="empty_folder_subtitle">يمكنك نقل المستندات إلى هذا المجلد أو مسح مستند جديد.</string>
+    <string name="empty_search_title">لا توجد نتائج مطابقة</string>
+    <string name="empty_search_subtitle">جرّب كتابة كلمة مختلفة أو تحقق من اختيار المجلد.</string>
+    <string name="default_document_prefix">مستند</string>
+    <string name="uncategorized_folder">بدون مجلد</string>
+    <string name="document_card_thumbnail">صورة مصغرة لصفحة المستند</string>
+
+    <plurals name="pages_count">
+        <item quantity="zero">لا توجد صفحات</item>
+        <item quantity="one">صفحة واحدة</item>
+        <item quantity="two">صفحتان</item>
+        <item quantity="few">%1$d صفحات</item>
+        <item quantity="many">%1$d صفحة</item>
+        <item quantity="other">%1$d صفحة</item>
+    </plurals>
+
+    <plurals name="documents_count">
+        <item quantity="zero">لا توجد مستندات</item>
+        <item quantity="one">مستند واحد</item>
+        <item quantity="two">مستندان</item>
+        <item quantity="few">%1$d مستندات</item>
+        <item quantity="many">%1$d مستنداً</item>
+        <item quantity="other">%1$d مستند</item>
+    </plurals>
+
+    <!-- Multi-select -->
+    <string name="selected_count">تم تحديد %1$d</string>
+    <string name="select_all">تحديد الكل</string>
+    <string name="clear_selection">إلغاء التحديد</string>
+    <string name="batch_delete_title">نقل المستندات لسلة المحذوفات؟</string>
+    <string name="batch_delete_message">سيتم نقل %1$d مستندات إلى سلة المحذوفات والاحتفاظ بها لمدة 30 يوماً قبل الحذف النهائي.</string>
+    <string name="batch_deleted_message">تم نقل %1$d مستندات إلى سلة المحذوفات</string>
+    <string name="batch_moved_message">تم نقل %1$d مستندات</string>
+    <string name="batch_share_empty">تعذّر تجهيز ملفات PDF للمشاركة</string>
+
+    <!-- Document Viewer -->
+    <string name="review_title">مراجعة الصفحات</string>
+    <string name="navigate_back">رجوع</string>
+    <string name="add_pages">إضافة صفحات</string>
+    <string name="toggle_thumbnails">عرض الشريط المصغّر</string>
+    <string name="viewer_action_add">إضافة</string>
+    <string name="viewer_action_edit">تحرير</string>
+    <string name="viewer_action_ocr">استخراج النص</string>
+    <string name="viewer_action_share">مشاركة</string>
+    <string name="viewer_action_save_pdf">حفظ PDF</string>
+    <string name="save_pdf">حفظ PDF</string>
+    <string name="save_jpg">حفظ صور JPG</string>
+    <string name="save_to_library">حفظ</string>
+    <string name="page_number_label">صفحة %1$d</string>
+    <string name="page_thumbnail_desc">صفحة رقم %1$d</string>
+    <string name="id_card_page_label">بطاقة</string>
+    <string name="apply_filter_all">تطبيق الفلتر على كل الصفحات</string>
+    <string name="review_no_pages_title">لا توجد صفحات</string>
+    <string name="review_no_pages_subtitle">أضف صفحات باستخدام الماسح الضوئي لمتابعة الحفظ.</string>
+    <string name="document_limit_reached">تم بلوغ الحد الأقصى (٥٠ صفحة) لهذا المستند</string>
+    <string name="edit_document_name">تعديل الاسم</string>
+    <string name="add_pages_sheet_title">إضافة صفحات</string>
+    <string name="add_pages_camera">مسح بالكاميرا</string>
+    <string name="add_pages_gallery">استيراد من المعرض</string>
+    <string name="edit_controls_title">تحرير الصفحة والمستند</string>
+
+    <!-- Filters -->
+    <string name="filters_label">الفلتر</string>
+    <string name="filter_original">الأصلي</string>
+    <string name="filter_auto">تلقائي</string>
+    <string name="filter_brighten">تفتيح</string>
+    <string name="filter_enhance">التحسين</string>
+    <string name="filter_color_scan">مسح ضوئي</string>
+    <string name="filter_grayscale">رمادي</string>
+    <string name="filter_bw">أبيض وأسود</string>
+    <string name="filter_whiteboard">سبورة</string>
+    <string name="filter_page_scope">الصفحة الحالية</string>
+    <string name="filter_doc_scope">كل المستند</string>
+    <string name="filter_apply_to_all">تطبيق على الكل</string>
+    <string name="filter_reset_to_doc">الرجوع لفلتر المستند</string>
+
+    <!-- Manual perspective crop -->
+    <string name="crop_action">اقتصاص</string>
+    <string name="crop_title">اقتصاص الصفحة</string>
+    <string name="crop_hint">اسحب الزوايا الأربع لمحاذاة حواف المستند</string>
+    <string name="crop_rotate_90">تدوير 90°</string>
+    <string name="crop_reset">إعادة تعيين</string>
+    <string name="crop_preview">معاينة</string>
+    <string name="crop_edit_corners">تعديل الزوايا</string>
+    <string name="crop_done">تم</string>
+    <string name="crop_restore_original">استعادة الأصل</string>
+    <string name="crop_applied_message">تم اقتصاص الصفحة وتعديل المنظور</string>
+    <string name="crop_restored_message">تمت استعادة الصورة الأصلية</string>
+    <string name="crop_invalid_quad">يرجى ضبط الزوايا الأربع بشكل صحيح</string>
+    <string name="crop_error_generic">تعذّر تطبيق الاقتصاص</string>
+    <string name="confirm_restore_original_title">استعادة الأصل؟</string>
+    <string name="confirm_restore_original_message">سيتم التراجع عن الاقتصاص وإرجاع الصورة الأصلية لهذه الصفحة.</string>
+
+    <!-- Page viewer -->
+    <string name="page_viewer_title">صفحة %1$d من %2$d</string>
+    <string name="rotate_left">تدوير لليسار</string>
+    <string name="rotate_right">تدوير لليمين</string>
+    <string name="delete_page">حذف الصفحة</string>
+    <string name="move_page_left">نقل لليسار</string>
+    <string name="move_page_right">نقل لليمين</string>
+
+    <!-- Share Sheet -->
+    <string name="share_sheet_title">مشاركة وتصدير</string>
+    <string name="share_quick_pdf">PDF</string>
+    <string name="share_quick_jpg">JPG</string>
+    <string name="share_as_pdf">المشاركة كملف PDF</string>
+    <string name="share_as_images">المشاركة كصور</string>
+    <string name="export_separate_pdfs">تصدير كل صفحة كملف PDF منفصل</string>
+    <string name="save_to_downloads">الحفظ في التنزيلات</string>
+    <string name="saved_to_downloads_success">تم حفظ PDF في مجلد التنزيلات</string>
+    <string name="saved_to_downloads_error">تعذّر الحفظ في التنزيلات</string>
+    <string name="separate_pdfs_saved_message">تم إنشاء %1$d ملفات PDF منفصلة</string>
+
+    <!-- ID Card Composer -->
+    <string name="id_card_title">مسح بطاقة</string>
+    <string name="id_card_subtitle">اختر أو امسح الوجه الأمامي والخلفي ليتم دمجهما في صفحة A4 واحدة.</string>
+    <string name="id_card_front">الوجه الأمامي</string>
+    <string name="id_card_back">الوجه الخلفي</string>
+    <string name="id_card_capture">مسح</string>
+    <string name="id_card_pick">معرض</string>
+    <string name="id_card_replace">تغيير</string>
+    <string name="id_card_preview">معاينة الصفحة المجمّعة</string>
+    <string name="id_card_create_button">إنشاء صفحة البطاقة</string>
+    <string name="id_card_compose_error">تعذّر دمج صورتي البطاقة</string>
+    <string name="id_card_default_name">بطاقة</string>
+
+    <!-- Document & Folder actions -->
+    <string name="rename">إعادة تسمية</string>
+    <string name="move_to_folder">نقل إلى مجلد</string>
+    <string name="delete">حذف</string>
+    <string name="share">مشاركة</string>
+    <string name="cancel">إلغاء</string>
+    <string name="confirm">تأكيد</string>
+    <string name="create">إنشاء</string>
+    <string name="save">حفظ</string>
+    <string name="close">إغلاق</string>
+    <string name="discard">تجاهل</string>
+    <string name="folder_options">إدارة المجلد</string>
+    <string name="folder_name_hint">اسم المجلد</string>
+    <string name="document_name_hint">اسم المستند</string>
+    <string name="rename_document_title">إعادة تسمية المستند</string>
+    <string name="save_pdf_dialog_title">حفظ بصيغة PDF</string>
+    <string name="save_jpg_dialog_title">حفظ صور JPG</string>
+    <string name="save_document_dialog_title">حفظ المستند</string>
+    <string name="create_folder_title">إنشاء مجلد جديد</string>
+    <string name="rename_folder_title">إعادة تسمية المجلد</string>
+    <string name="choose_folder_title">نقل إلى مجلد</string>
+    <string name="folder_already_exists">يوجد مجلد بهذا الاسم بالفعل</string>
+    <string name="name_cannot_be_empty">الرجاء إدخال اسم صالح</string>
+
+    <!-- Confirmations -->
+    <string name="confirm_delete_document_title">نقل المستند لسلة المحذوفات؟</string>
+    <string name="confirm_delete_document_message">سيتم نقل «%1$s» إلى سلة المحذوفات لمدة 30 يوماً ويمكنك استرجاعه في أي وقت قبل الحذف النهائي.</string>
+    <string name="confirm_delete_page_title">حذف هذه الصفحة؟</string>
+    <string name="confirm_delete_page_message">سيتم إزالة الصفحة رقم %1$d من المستند. لا يمكن التراجع عن هذا الإجراء.</string>
+    <string name="confirm_delete_folder_title">حذف المجلد؟</string>
+    <string name="confirm_delete_folder_message">سيتم حذف المجلد «%1$s» فقط. ستبقى جميع مستنداته محفوظة داخل «كل المستندات».</string>
+    <string name="confirm_discard_scan_title">تجاهل المسح غير المحفوظ؟</string>
+    <string name="confirm_discard_scan_message">لم تقم بحفظ هذا المستند بعد. هل تريد الخروج وتجاهل الصفحات الممسوحة؟</string>
+    <string name="confirm_clear_exports_title">حذف ملفات التصدير المؤقتة؟</string>
+    <string name="confirm_clear_exports_message">سيتم مسح نسخ PDF و JPG المُصدَّرة من ذاكرة التصدير المؤقتة. لن تتأثر المستندات الأصلية في المكتبة.</string>
+
+    <!-- Feedback / Snackbars -->
+    <string name="scan_cancelled">تم إلغاء المسح</string>
+    <string name="scan_no_pages">لم يتم إرجاع أي صفحات</string>
+    <string name="scan_error_format">تعذّر تشغيل الماسح الضوئي: %1$s</string>
+    <string name="scan_error_generic">تعذّر تشغيل الماسح الضوئي</string>
+    <string name="document_saved_message">تم حفظ المستند في المكتبة</string>
+    <string name="pdf_saved_message">تم حفظ ملف PDF بنجاح</string>
+    <string name="jpg_saved_message">تم حفظ %1$d صورة JPG بنجاح</string>
+    <string name="export_error_generic">تعذّر التصدير. يرجى المحاولة مرة أخرى.</string>
+    <string name="share_error_no_app">لا يوجد تطبيق على الجهاز يقدر يستقبل الملف ده للمشاركة</string>
+    <string name="exports_cleared_message">تم تنظيف ملفات التصدير المؤقتة</string>
+    <string name="document_deleted_message">تم نقل المستند إلى سلة المحذوفات</string>
+    <string name="folder_deleted_message">تم حذف المجلد</string>
+    <string name="document_moved_message">تم نقل المستند</string>
+    <string name="working_indicator">جارٍ المعالجة…</string>
+
+    <!-- Me / About / Storage -->
+    <string name="about_version">الإصدار %1$s</string>
+    <string name="about_description">ماسح مستندات بسيط وسريع يعمل بالكامل دون اتصال بالإنترنت. جميع صورك ومستنداتك تُحفظ محلياً على جهازك فقط: بدون حسابات، بدون إعلانات، بدون علامات مائية، وبدون تحليلات. إذن الإنترنت يُستخدم فقط عند اختيارك الصريح لخيار «استخراج النص أونلاين» بمفتاحك الخاص.</string>
+    <string name="about_font_credit">الخط المستخدم: Cairo من Google Fonts (رخصة SIL Open Font License 1.1 المضمنة داخل التطبيق).</string>
+    <string name="me_offline_badge">يعمل دون إنترنت • خصوصية كاملة</string>
+    <string name="me_privacy_title">الخصوصية والتطبيق</string>
+    <string name="storage_documents_label">عدد المستندات</string>
+    <string name="storage_pages_label">إجمالي الصفحات</string>
+    <string name="storage_library_size_label">مساحة المكتبة</string>
+    <string name="storage_exports_size_label">ملفات التصدير المؤقتة</string>
+    <string name="storage_total_label">المساحة الإجمالية</string>
+    <string name="clear_exports_button">تنظيف ملفات التصدير</string>
+    <string name="bytes_unit">%1$s بايت</string>
+    <string name="kb_unit">%1$s ك.ب</string>
+    <string name="mb_unit">%1$s م.ب</string>
+    <string name="gb_unit">%1$s ج.ب</string>
+
+    <!-- OCR -->
+    <string name="ocr_title">استخراج النص</string>
+    <string name="ocr_engine_label">محرك الاستخراج</string>
+    <string name="ocr_engine_offline">على الجهاز (بدون إنترنت)</string>
+    <string name="ocr_engine_online">أونلاين</string>
+    <string name="ocr_range_label">نطاق الصفحات</string>
+    <string name="ocr_range_current">الصفحة الحالية</string>
+    <string name="ocr_range_all">كل الصفحات</string>
+    <string name="ocr_start_button">استخراج</string>
+    <string name="ocr_progress_format">الصفحة %1$d من %2$d</string>
+    <string name="ocr_preparing_engine">جارٍ تجهيز محرك الاستخراج…</string>
+    <string name="ocr_cancelled_message">تم إلغاء استخراج النص</string>
+    <string name="ocr_empty_result">مفيش نص واضح في الصفحة دي</string>
+    <string name="ocr_copy">نسخ</string>
+    <string name="ocr_copied_message">تم نسخ النص</string>
+    <string name="ocr_save_txt">حفظ كملف نصي</string>
+    <string name="ocr_txt_saved_message">تم حفظ الملف النصي</string>
+    <string name="ocr_txt_saved_downloads">تم حفظ الملف النصي في مجلد التنزيلات</string>
+    <string name="ocr_txt_save_error">تعذّر حفظ الملف النصي</string>
+    <string name="ocr_meta_format">المحرك: %1$s • المدة: %2$s ثانية</string>
+    <string name="ocr_online_key_missing">لا يوجد مفتاح API محفوظ. أضف مفتاحك المجاني من صفحة «أنا» ثم أعد المحاولة.</string>
+    <string name="ocr_go_to_key_settings">الانتقال إلى «أنا» لإضافة المفتاح</string>
+    <string name="ocr_error_tessdata_missing">ملفات اللغة العربية أو الإنجليزية غير موجودة أو تالفة داخل التطبيق.</string>
+    <string name="ocr_error_tesseract_init">تعذّر تشغيل محرك Tesseract على الجهاز.</string>
+    <string name="ocr_error_bitmap_load">تعذّر قراءة صورة الصفحة.</string>
+    <string name="ocr_error_invalid_key">مفتاح API غير صالح أو لا يملك الصلاحية. تحقق منه في صفحة «أنا».</string>
+    <string name="ocr_error_quota">تم تجاوز حد الاستخدام المسموح به للمفتاح. حاول لاحقاً أو استخدم الاستخراج على الجهاز.</string>
+    <string name="ocr_error_no_connection">لا يوجد اتصال بالإنترنت أو تعذّر الوصول للخدمة.</string>
+    <string name="ocr_error_server_format">حدث خطأ من الخدمة (رمز %1$d).</string>
+    <string name="ocr_error_generic">تعذّر استخراج النص. يرجى المحاولة مرة أخرى.</string>
+    <string name="ocr_page_heading">صفحة %1$d</string>
+    <string name="ocr_share_text_chooser">مشاركة النص المستخرج</string>
+    <string name="ocr_share_txt_chooser">مشاركة الملف النصي</string>
+
+    <!-- Online OCR settings in Me -->
+    <string name="online_ocr_card_title">استخراج النص أونلاين</string>
+    <string name="online_ocr_card_desc">يحتاج هذا الخيار إلى مفتاح مجاني من Google AI Studio. أما الاستخراج على الجهاز فلا يحتاج أي مفتاح ويعمل بالكامل بدون إنترنت.</string>
+    <string name="online_ocr_key_label">مفتاح Gemini API</string>
+    <string name="online_ocr_save_key">حفظ المفتاح</string>
+    <string name="online_ocr_delete_key">حذف المفتاح</string>
+    <string name="online_ocr_status_saved">مفتاح محفوظ</string>
+    <string name="online_ocr_status_missing">مفيش مفتاح</string>
+    <string name="online_ocr_key_saved_toast">تم حفظ المفتاح محلياً على الجهاز</string>
+    <string name="online_ocr_key_deleted_toast">تم حذف المفتاح</string>
+    <string name="online_ocr_get_key_link">الحصول على مفتاح مجاني من Google AI Studio</string>
+    <string name="online_ocr_show_key">إظهار المفتاح</string>
+    <string name="online_ocr_hide_key">إخفاء المفتاح</string>
+    <string name="confirm_delete_key_title">حذف المفتاح؟</string>
+    <string name="confirm_delete_key_message">سيتم حذف مفتاح Gemini API المحفوظ على هذا الجهاز.</string>
+    <string name="open_link_error">لا يوجد متصفح متاح لفتح الرابط</string>
+
+    <!-- Signatures -->
+    <string name="tool_signature">التوقيع</string>
+    <string name="tool_signature_desc">ارسم توقيعك واحفظه وضعه فوق صفحات المستند</string>
+    <string name="signature_screen_title">التوقيع</string>
+    <string name="signature_place_title">موضع التوقيع</string>
+    <string name="signature_draw_hint">ارسم توقيعك هنا بإصبعك</string>
+    <string name="signature_color_label">اللون</string>
+    <string name="signature_color_black">أسود</string>
+    <string name="signature_color_blue">أزرق</string>
+    <string name="signature_thickness_label">السُمك</string>
+    <string name="signature_thickness_thin">رفيع</string>
+    <string name="signature_thickness_medium">وسط</string>
+    <string name="signature_thickness_thick">عريض</string>
+    <string name="signature_undo_stroke">تراجع</string>
+    <string name="signature_clear">مسح</string>
+    <string name="signature_save_button">حفظ التوقيع</string>
+    <string name="signature_save_and_place">حفظ التوقيع</string>
+    <string name="signature_saved_list_title">التوقيعات المحفوظة</string>
+    <string name="signature_saved_list_empty">لا توجد توقيعات محفوظة بعد. ارسم توقيعاً واضغط «حفظ التوقيع».</string>
+    <string name="signature_saved_message">تم حفظ التوقيع</string>
+    <string name="signature_save_error">تعذّر حفظ التوقيع</string>
+    <string name="signature_deleted_message">تم حذف التوقيع</string>
+    <string name="signature_delete_cd">حذف التوقيع</string>
+    <string name="signature_item_cd">توقيع محفوظ</string>
+    <string name="signature_draw_empty_error">ارسم توقيعاً أولاً قبل الحفظ</string>
+    <string name="signature_zoom_in">تكبير</string>
+    <string name="signature_zoom_out">تصغير</string>
+    <string name="signature_apply">تطبيق</string>
+    <string name="signature_placement_hint">اسحب للتحريك، وقرّب أو دوّر بإصبعين</string>
+    <string name="signature_applied_message">تم إضافة التوقيع على الصفحة</string>
+    <string name="signature_apply_error">تعذّر تطبيق التوقيع</string>
+    <string name="signature_page_signed">موقّعة</string>
+    <string name="signature_undo_action">تراجع عن التوقيع</string>
+    <string name="signature_restored_message">تم التراجع عن التوقيع</string>
+    <string name="confirm_undo_signature_title">تراجع عن التوقيع؟</string>
+    <string name="confirm_undo_signature_message">سيتم إزالة التوقيعات المضافة على هذه الصفحة واستعادة صورتها قبل التوقيع.</string>
+    <string name="confirm_delete_signature_title">حذف التوقيع؟</string>
+    <string name="confirm_delete_signature_message">سيتم حذف هذا التوقيع المحفوظ من الجهاز. التوقيعات المدمجة سابقاً داخل صفحات المستندات لن تتأثر.</string>
+    <string name="storage_signatures_size_label">مساحة التوقيعات</string>
+    <string name="signature_sign_latest_doc">توقيع آخر مستند</string>
+    <string name="signature_no_doc_hint">يمكنك حفظ توقيعاتك هنا لاستخدامها لاحقاً من قائمة خيارات أي مستند.</string>
+
+    <!-- Long Image Export -->
+    <string name="long_image_action">صورة طويلة</string>
+    <string name="long_image_file_label">صورة طويلة</string>
+    <string name="long_image_progress_title">جارٍ إنشاء الصورة الطويلة</string>
+    <string name="long_image_progress_format">بجمع الصفحة %1$d من %2$d</string>
+    <string name="long_image_result_title">الصورة الطويلة جاهزة</string>
+    <string name="long_image_dimensions_format">%1$d × %2$d بكسل</string>
+    <string name="long_image_reduced_width_note">تم تقليل العرض تلقائياً إلى %1$d بكسل ليناسب الذاكرة المتاحة</string>
+    <string name="long_image_done">تم</string>
+    <string name="long_image_saved_downloads">تم حفظ الصورة الطويلة في مجلد التنزيلات</string>
+    <string name="long_image_save_downloads_error">تعذّر حفظ الصورة الطويلة في التنزيلات</string>
+    <string name="long_image_cancelled">تم إلغاء إنشاء الصورة الطويلة</string>
+    <string name="long_image_error_no_pages">لا توجد صفحات في هذا المستند لتجميعها</string>
+    <string name="long_image_error_missing_page">تعذّر قراءة ملف الصفحة رقم %1$d</string>
+    <string name="long_image_error_too_large">المستند طويل جداً ولا يمكن تجميعه في صورة واحدة ضمن حدود الذاكرة</string>
+    <string name="long_image_error_generic">تعذّر إنشاء الصورة الطويلة. يرجى المحاولة مرة أخرى.</string>
+    <string name="long_image_preview_cd">معاينة الصورة الطويلة</string>
+    <string name="share_single_jpg_chooser">مشاركة الصورة الطويلة</string>
+
+    <!-- Document Password Lock -->
+    <string name="lock_document_action">قفل المستند</string>
+    <string name="remove_lock_action">إزالة القفل</string>
+    <string name="batch_lock_label">قفل</string>
+    <string name="doc_locked_label">مقفول</string>
+    <string name="doc_locked_blocked_action">المستند مقفول — افتحه الأول</string>
+    <string name="lock_dialog_title">قفل بكلمة سر</string>
+    <string name="lock_batch_dialog_title">قفل المستندات المحددة</string>
+    <string name="lock_password_label">كلمة السر</string>
+    <string name="lock_confirm_password_label">تأكيد كلمة السر</string>
+    <string name="lock_show_password">إظهار كلمة السر</string>
+    <string name="lock_hide_password">إخفاء كلمة السر</string>
+    <string name="lock_min_length_error">كلمة السر لازم تكون ٤ حروف على الأقل</string>
+    <string name="lock_mismatch_error">كلمتا السر غير متطابقتين</string>
+    <string name="lock_honest_note">ده قفل جوّه التطبيق، مش تشفير للملفات</string>
+    <string name="lock_confirm_button">قفل</string>
+    <string name="unlock_dialog_title">فتح المستند</string>
+    <string name="unlock_dialog_button">فتح</string>
+    <string name="unlock_wrong_password">كلمة السر غلط</string>
+    <string name="unlock_attempts_remaining">متبقي %1$d من %2$d محاولات</string>
+    <string name="unlock_lockout_message">تم إيقاف المحاولات مؤقتاً. حاول بعد %1$d ثانية</string>
+    <string name="remove_lock_dialog_title">إزالة القفل</string>
+    <string name="remove_lock_dialog_hint">أدخل كلمة السر الحالية لإزالة القفل عن هذا المستند</string>
+    <string name="remove_lock_confirm_button">إزالة القفل</string>
+    <string name="forgot_password_action">نسيت كلمة السر</string>
+    <string name="forgot_password_title">نسيت كلمة السر؟</string>
+    <string name="forgot_password_message">التطبيق لا يحفظ كلمة السر نفسها، لذلك لا يمكن استرجاعها أبداً. الطريقة الوحيدة في هذه الحالة هي حذف المستند بالكامل.</string>
+    <string name="forgot_password_delete_button">حذف المستند</string>
+    <string name="document_locked_success">تم قفل المستند</string>
+    <string name="document_unlocked_removed">تمت إزالة القفل عن المستند</string>
+    <string name="batch_all_already_locked">كل المستندات المحددة مقفولة بالفعل</string>
+    <string name="batch_locked_with_skipped">اتقفل %1$d وتم تجاوز %2$d مقفول بالفعل</string>
+    <string name="locked_badge_cd">مستند مقفول</string>
+
+    <plurals name="batch_locked_count">
+        <item quantity="zero">لم يتم قفل أي مستند</item>
+        <item quantity="one">اتقفل مستند واحد</item>
+        <item quantity="two">اتقفل مستندان</item>
+        <item quantity="few">اتقفل %1$d مستندات</item>
+        <item quantity="many">اتقفل %1$d مستند</item>
+        <item quantity="other">اتقفل %1$d مستند</item>
+    </plurals>
+
+    <!-- QR & Barcode Scanner -->
+    <string name="tool_qr_scanner">مسح QR وباركود</string>
+    <string name="tool_qr_scanner_desc">اقرأ رموز QR والباركود بدون إذن كاميرا ودون إنترنت</string>
+    <string name="qr_result_title">نتيجة المسح</string>
+    <string name="qr_value_label">المحتوى</string>
+    <string name="qr_format_label">النوع</string>
+    <string name="qr_time_label">الوقت</string>
+    <string name="qr_copy">نسخ</string>
+    <string name="qr_copied">تم نسخ المحتوى</string>
+    <string name="qr_open_browser">فتح في المتصفح</string>
+    <string name="qr_share">مشاركة</string>
+    <string name="qr_done">تم</string>
+    <string name="qr_scan_again">مسح رمز آخر</string>
+    <string name="qr_history_title">آخر %1$d مسحات</string>
+    <string name="qr_history_empty">لا يوجد سجل مسح حتى الآن</string>
+    <string name="qr_clear_history">مسح السجل</string>
+    <string name="qr_clear_history_title">مسح سجل QR والباركود؟</string>
+    <string name="qr_clear_history_message">سيتم حذف جميع عمليات مسح QR والباركود المحفوظة محلياً.</string>
+    <string name="qr_history_cleared">تم مسح السجل</string>
+    <string name="qr_unavailable">خدمة مسح QR والباركود غير متاحة على هذا الجهاز حالياً</string>
+    <string name="qr_cancelled">تم إلغاء المسح</string>
+    <string name="qr_empty_result">لم يتم العثور على محتوى داخل الرمز</string>
+    <string name="qr_share_chooser">مشاركة محتوى الرمز</string>
+    <string name="qr_format_unknown">أخرى</string>
+    <string name="qr_open_url_error">تعذّر فتح الرابط</string>
+    <string name="nav_center_scan_cd">مسح مستند بالكاميرا</string>
+
+    <!-- Date Stamp -->
+    <string name="tool_date_stamp">ختم التاريخ</string>
+    <string name="tool_date_stamp_desc">أضف ختم التاريخ والوقت وملاحظة قصيرة على الصفحة</string>
+    <string name="stamp_screen_title">ختم التاريخ</string>
+    <string name="stamp_corner_label">الموضع</string>
+    <string name="stamp_corner_top_right">أعلى اليمين</string>
+    <string name="stamp_corner_top_left">أعلى اليسار</string>
+    <string name="stamp_corner_bottom_right">أسفل اليمين</string>
+    <string name="stamp_corner_bottom_left">أسفل اليسار</string>
+    <string name="stamp_size_label">الحجم</string>
+    <string name="stamp_size_small">صغير</string>
+    <string name="stamp_size_medium">وسط</string>
+    <string name="stamp_size_large">كبير</string>
+    <string name="stamp_note_label">ملاحظة قصيرة (اختياري)</string>
+    <string name="stamp_note_placeholder">مثال: تم الاستلام</string>
+    <string name="stamp_apply_button">تطبيق الختم</string>
+    <string name="stamp_applied_message">تم إضافة ختم التاريخ على الصفحة</string>
+    <string name="stamp_apply_error">تعذّر إضافة ختم التاريخ</string>
+    <string name="stamp_page_stamped">مختومة بالتاريخ</string>
+    <string name="stamp_undo_action">تراجع عن الختم</string>
+    <string name="stamp_restored_message">تم التراجع عن ختم التاريخ</string>
+    <string name="confirm_undo_stamp_title">تراجع عن الختم؟</string>
+    <string name="confirm_undo_stamp_message">سيتم إزالة ختم التاريخ من هذه الصفحة واستعادة صورتها قبله.</string>
+    <string name="stamp_no_document">لا توجد مستندات بعد لإضافة ختم التاريخ</string>
+
+    <!-- Whiteboard Mode -->
+    <string name="tool_whiteboard">وضع السبورة</string>
+    <string name="tool_whiteboard_desc">صوّر السبورة لتبييض الخلفية وإبراز خطوط الأقلام</string>
+    <string name="whiteboard_dialog_title">مسح السبورة</string>
+    <string name="whiteboard_dialog_message">صوّر السبورة بشكل مواجه وتجنّب الإضاءة المنعكسة القوية. سيتم تبييض الخلفية وتقليل ضوضاء الألوان مع إبقاء الكتابة داكنة وواضحة تلقائياً، ويمكنك دائماً الرجوع لفلتر «الأصلي».</string>
+    <string name="whiteboard_start_scan">ابدأ المسح</string>
+    <string name="whiteboard_applied_all">تم تطبيق فلتر «سبورة» على %1$d صفحة</string>
+    <string name="whiteboard_partial_skipped">تم تطبيق فلتر «سبورة» على بعض الصفحات، وتعذّر تحسين الصفحات: %1$s فاحتُفظ بها كما هي</string>
+    <string name="whiteboard_none_improved">لم يمكن تحسين هذه الصورة تلقائياً بفلتر السبورة، لذلك تم الاحتفاظ بها كما هي</string>
+
+    <!-- Book Spread Mode -->
+    <string name="tool_book_mode">وضع الكتاب</string>
+    <string name="tool_book_mode_desc">اقسم صورة صفحتين متقابلتين إلى صفحتين منفصلتين</string>
+    <string name="book_screen_title">وضع الكتاب</string>
+    <string name="book_honest_note">بيقسم الصفحتين المتقابلتين لصفحتين — الانحناء الشديد مش بيتصلّح أوتوماتيك، استخدم الاقتصاص بعدها</string>
+    <string name="book_flatten_toggle">تسطيح</string>
+    <string name="book_flatten_desc">تفتيح خفيف لظل منتصف الكتاب وتحسين التباين فقط</string>
+    <string name="book_right_page_label">صفحة يمين</string>
+    <string name="book_left_page_label">صفحة شمال</string>
+    <string name="book_save_two_pages">حفظ الصفحتين</string>
+    <string name="book_preview_title">معاينة الصفحتين الناتجتين</string>
+    <string name="book_split_error">تعذّر تقسيم صورة الكتاب. حاول مرة أخرى.</string>
+    <string name="book_split_saved">تم حفظ صفحتين منفصلتين — يمكنك تعديل حواف كل صفحة من «اقتصاص»</string>
+    <string name="book_default_name">كتاب</string>
+    <string name="book_drag_handle_cd">اسحب خط التقسيم</string>
+
+    <!-- Office Export (Word & Excel) -->
+    <string name="export_to_word">إلى Word</string>
+    <string name="export_to_excel">إلى Excel</string>
+    <string name="office_export_progress_word">جارٍ إنشاء ملف Word…</string>
+    <string name="office_export_progress_excel">جارٍ إنشاء ملف Excel…</string>
+    <string name="office_export_ocr_page_format">جارٍ قراءة النص من الصفحة %1$d من %2$d (على الجهاز)</string>
+    <string name="office_export_writing">جارٍ تجهيز الملف…</string>
+    <string name="office_export_empty_text">لا يوجد نص قابل للتصدير في هذا المستند</string>
+    <string name="office_export_error">تعذّر إنشاء الملف. يرجى المحاولة مرة أخرى.</string>
+    <string name="office_export_cancelled">تم إلغاء التصدير</string>
+    <string name="office_result_word_title">ملف Word جاهز</string>
+    <string name="office_result_excel_title">ملف Excel جاهز</string>
+    <string name="office_result_word_note">تم تصدير النص فقط (بدون صور مضمنة) لضمان فتح الملف بدون أخطاء في Word وتطبيقات المستندات.</string>
+    <string name="office_result_excel_note">ورقة عمل واحدة «الصفحات» مبنية على أسطر النص فقط (بدون اكتشاف تلقائي للجداول).</string>
+    <string name="office_result_ocr_pages">تم استخراج النص تلقائياً (على الجهاز) من الصفحات: %1$s</string>
+    <string name="office_result_ocr_all_cached">استُخدم النص المستخرج مسبقاً بدون إعادة قراءة الصفحات.</string>
+    <string name="office_saved_downloads_word">تم حفظ ملف Word في مجلد التنزيلات</string>
+    <string name="office_saved_downloads_excel">تم حفظ ملف Excel في مجلد التنزيلات</string>
+    <string name="office_save_downloads_error">تعذّر حفظ الملف في مجلد التنزيلات</string>
+    <string name="share_word_chooser">مشاركة ملف Word</string>
+    <string name="share_excel_chooser">مشاركة ملف Excel</string>
+    <string name="office_excel_sheet_name">الصفحات</string>
+    <string name="office_excel_col_page">الصفحة</string>
+    <string name="office_excel_col_text">النص</string>
+
+    <!-- Accessibility / Sharing -->
+    <string name="share_pdf_chooser">مشاركة ملف PDF</string>
+    <string name="share_jpg_chooser">مشاركة صور JPG</string>
+    <string name="share_separate_pdfs_chooser">مشاركة ملفات PDF المنفصلة</string>
+
+    <!-- Restore & Enhance -->
+    <string name="tool_restore_enhance">استعادة وتحسين</string>
+    <string name="tool_restore_enhance_desc">اضبط الحدّة وإزالة التشويش والتباين يدوياً على الصفحة</string>
+    <string name="restore_screen_title">استعادة وتحسين</string>
+    <string name="restore_sharpen_label">الحدّة</string>
+    <string name="restore_denoise_label">إزالة التشويش</string>
+    <string name="restore_contrast_label">التباين</string>
+    <string name="restore_auto_button">تلقائي</string>
+    <string name="restore_reset_button">إعادة ضبط</string>
+    <string name="restore_apply_button">تطبيق</string>
+    <string name="restore_preview_updating">جارٍ تحديث المعاينة…</string>
+    <string name="restore_no_change_notice">لا يوجد أي تغيير لتطبيقه — حرّك أحد الأشرطة أو اضغط «تلقائي»</string>
+    <string name="restore_identical_notice">النتيجة مطابقة تقريباً للصورة الحالية، لذلك لم يُحفظ ملف جديد</string>
+    <string name="restore_applied_message">تم تطبيق التحسينات على الصفحة</string>
+    <string name="restore_apply_error">تعذّر حفظ الصورة المحسّنة</string>
+    <string name="restore_page_restored">محسّنة</string>
+    <string name="restore_undo_action">تراجع</string>
+    <string name="restore_undo_full_action">تراجع عن التحسين</string>
+    <string name="restore_restored_message">تم التراجع عن التحسين واستعادة الصورة السابقة</string>
+    <string name="confirm_undo_restore_title">تراجع عن التحسين؟</string>
+    <string name="confirm_undo_restore_message">سيتم إزالة تعديلات الاستعادة والتحسين واستعادة الصورة السابقة لهذه الصفحة.</string>
+    <string name="restore_no_document">لا توجد مستندات بعد لاستعادة وتحسينها</string>
+
+    <!-- Smart Erase -->
+    <string name="tool_smart_erase">مسح ذكي</string>
+    <string name="erase_screen_title">مسح ذكي</string>
+    <string name="erase_honest_note">بتملأ المكان بلون الورق اللي حواليه — مش بتخترع محتوى جديد ولا بتشيل أجسام معقدة</string>
+    <string name="erase_brush_size_label">حجم الفرشاة</string>
+    <string name="erase_undo_stroke">تراجع</string>
+    <string name="erase_clear_all">مسح</string>
+    <string name="erase_remove_button">إزالة</string>
+    <string name="erase_apply_button">تطبيق</string>
+    <string name="erase_edit_again">تعديل</string>
+    <string name="erase_empty_mask_error">لوّن البقعة أو الظل أولاً قبل الضغط على «إزالة»</string>
+    <string name="erase_processing_label">جارٍ ملء المنطقة بلون الورق المحيط…</string>
+    <string name="erase_no_change_error">تعذّر تحسين المنطقة المحددة أو لم يتم العثور على تغيير واضح</string>
+    <string name="erase_applied_message">تم تطبيق المسح وحفظ الصفحة الجديدة</string>
+    <string name="erase_apply_error">تعذّر حفظ نتيجة المسح</string>
+    <string name="erase_page_erased">معدّلة بالمسح</string>
+    <string name="erase_undo_action">تراجع عن المسح</string>
+    <string name="erase_restored_message">تم التراجع عن المسح واستعادة الصورة السابقة</string>
+    <string name="confirm_undo_erase_title">تراجع عن المسح؟</string>
+    <string name="confirm_undo_erase_message">سيتم التراجع عن المسح الذكي واستعادة الصورة السابقة لهذه الصفحة.</string>
+
+    <!-- Translate (optional, uses Gemini API key) -->
+    <string name="tool_translate">ترجمة</string>
+    <string name="tool_translate_desc">ترجم نص الصفحة أو المستند بين العربية والإنجليزية عبر مفتاح Gemini</string>
+    <string name="translate_needs_key_badge">محتاج مفتاح Gemini</string>
+    <string name="translate_needs_key_dialog_title">الترجمة تحتاج مفتاح Gemini</string>
+    <string name="translate_needs_key_dialog_message">ميزة الترجمة اختيارية وتستخدم مفتاح Gemini API الخاص بك المحفوظ في صفحة «أنا» (نفس مفتاح استخراج النص أونلاين). بدون المفتاح لن تتم أي ترجمة.</string>
+    <string name="translate_go_to_settings">الانتقال لإدخال المفتاح</string>
+    <string name="translate_screen_title">ترجمة</string>
+    <string name="translate_target_lang_label">اللغة المطلوبة</string>
+    <string name="translate_lang_arabic">العربية</string>
+    <string name="translate_lang_english">English</string>
+    <string name="translate_scope_label">نطاق الصفحات</string>
+    <string name="translate_start_button">ترجمة</string>
+    <string name="translate_ocr_progress_format">جارٍ قراءة النص من الصفحة %1$d من %2$d (على الجهاز)…</string>
+    <string name="translate_running_progress_format">جارٍ ترجمة الصفحة %1$d من %2$d…</string>
+    <string name="translate_cancelled_message">تم إلغاء الترجمة</string>
+    <string name="translate_empty_text">لا يوجد نص قابل للترجمة في الصفحات المحددة</string>
+    <string name="translate_no_document">لا توجد مستندات بعد لترجمتها</string>
+    <string name="translate_tab_translated">الترجمة</string>
+    <string name="translate_tab_original">النص الأصلي</string>
+    <string name="translate_copy">نسخ</string>
+    <string name="translate_copied_message">تم نسخ النص</string>
+    <string name="translate_save_txt">حفظ كملف نصي</string>
+    <string name="translate_txt_saved_downloads">تم حفظ ملف الترجمة في مجلد التنزيلات</string>
+    <string name="translate_txt_save_error">تعذّر حفظ ملف الترجمة</string>
+    <string name="translate_ocr_note_format">تم استخراج النص تلقائياً (على الجهاز) من الصفحات: %1$s</string>
+    <string name="translate_share_chooser">مشاركة الترجمة</string>
+    <string name="translate_error_invalid_key">مفتاح Gemini API غير صالح أو لا يملك الصلاحية. تحقق منه في صفحة «أنا».</string>
+    <string name="translate_error_quota">تم تجاوز حد الاستخدام المسموح به للمفتاح (Quota). حاول لاحقاً.</string>
+    <string name="translate_error_no_connection">لا يوجد اتصال بالإنترنت أو تعذّر الوصول إلى خدمة الترجمة.</string>
+    <string name="translate_error_server_format">حدث خطأ من خدمة الترجمة (رمز %1$d).</string>
+    <string name="translate_error_generic">تعذّرت الترجمة. يرجى المحاولة مرة أخرى.</string>
+
+    <!-- Full-text search («دوّر جوه الورق») -->
+    <string name="search_in_text_toggle">في النص</string>
+    <string name="search_in_text_placeholder">دوّر جوه نص الصفحات…</string>
+    <string name="tool_full_text_search">دوّر جوه الورق</string>
+    <string name="tool_full_text_search_desc">ابحث داخل النص المستخرج من كل صفحات المستندات على جهازك</string>
+    <string name="fts_skipped_locked_format">مستندات مقفولة اتخطّت: %1$d</string>
+    <string name="fts_unread_pages_format">صفحات من غير نص: %1$d</string>
+    <string name="fts_read_unread_button">اقرأ النص</string>
+    <string name="fts_ocr_progress_format">جارٍ قراءة الصفحة %1$d من %2$d (على الجهاز)…</string>
+    <string name="fts_empty_no_docs_title">مفيش مستندات لسه</string>
+    <string name="fts_empty_no_docs_subtitle">امسح أو استورد مستندات الأول علشان تقدر تدوّر جوه نصها.</string>
+    <string name="fts_empty_no_query_title">اكتب كلمة علشان تدوّر جوه الورق</string>
+    <string name="fts_empty_no_query_subtitle">البحث بيشتغل على النص المحفوظ في صفحاتك بدون إنترنت وبتجاهل الهمزات والتشكيل.</string>
+    <string name="fts_empty_no_results_title">مفيش نتائج مطابقة</string>
+    <string name="fts_empty_no_results_subtitle">جرّب كلمة تانية أو اضغط «اقرأ النص» لو في صفحات لسه مقراتش نصها.</string>
+    <string name="fts_page_label_format">صفحة %1$d</string>
+    <string name="fts_ocr_cancelled">تم إيقاف قراءة النص</string>
+    <string name="fts_ocr_done_format">تمت قراءة %1$d صفحة</string>
+
+    <!-- OCR Review & Correction («مراجعة النص») -->
+    <string name="review_text_title">مراجعة النص</string>
+    <string name="viewer_menu_review_text">مراجعة النص</string>
+    <string name="ocr_review_text_button">مراجعة النص</string>
+    <string name="review_save_button">حفظ التصحيح</string>
+    <string name="review_undo_button">تراجع</string>
+    <string name="review_reread_button">إعادة قراءة الصفحة</string>
+    <string name="review_reread_confirm_title">إعادة قراءة الصفحة؟</string>
+    <string name="review_reread_confirm_message">إعادة قراءة الصفحة هاتبدّل النص الحالي بالنص الجديد اللي هيطلع من Tesseract. هل تريد المتابعة؟</string>
+    <string name="review_confidence_legend">الكلمات اللي تحتها خط برتقالي ثقة المحرك فيها أقل من 60% — راجعها قبل الحفظ</string>
+    <string name="review_no_confidence_gemini">النص ده من محرك Gemini — مفيش نسب ثقة متاحة لكل كلمة</string>
+    <string name="review_confidence_unavailable">لا تتوفر نسب ثقة محفوظة لهذا النص</string>
+    <string name="review_mean_confidence_format">متوسط الثقة: %1$d%%</string>
+    <string name="review_saved_toast">تم حفظ التصحيح</string>
+    <string name="review_undone_toast">تم الرجوع للنص السابق</string>
+    <string name="review_empty_running_label">الصفحة مفيهاش نص محفوظ لسه — جارٍ القراءة على الجهاز…</string>
+    <string name="review_text_field_label">النص المستخرج (قابل للتعديل)</string>
+    <string name="review_text_field_placeholder">النص المستخرج هيظهر هنا…</string>
+    <string name="review_page_subtitle_format">%1$s • صفحة %2$d</string>
+    <string name="review_ocr_cancelled">تم إلغاء قراءة الصفحة</string>
+
+    <!-- Inspection Dictionary («قاموس التفتيش») -->
+    <string name="dict_title">قاموس التفتيش</string>
+    <string name="dict_card_desc">مصطلحات مخصصة بتصلّح أخطاء القراءة على الجهاز تلقائياً</string>
+    <string name="dict_card_status_on">مفعّل • %1$d مصطلح</string>
+    <string name="dict_card_status_off">متوقف • %1$d مصطلح</string>
+    <string name="dict_toggle_label">تشغيل التصحيح التلقائي</string>
+    <string name="dict_toggle_desc">بيطبّق بعد قراءة Tesseract الجديدة بس — مش بيغيّر أي نص كتبته بإيدك</string>
+    <string name="dict_term_hint">أضف مصطلح (اسم دواء، مستشفى، رقم تذكرة…)</string>
+    <string name="dict_add_button">إضافة</string>
+    <string name="dict_empty_title">القاموس فاضي</string>
+    <string name="dict_empty_subtitle">أضف أسماء الأدوية أو المستشفيات أو اللجان علشان تتصلّح لو فيها غلط بحرف واحد بعد القراءة على الجهاز.</string>
+    <string name="dict_duplicate_error">المصطلح ده موجود بالفعل في القاموس</string>
+    <string name="dict_min_length_note">التصحيح التلقائي بيشتغل على الكلمات المفردة بطول ٤ حروف أو أكتر وبفرق حرف واحد فقط.</string>
+    <string name="dict_delete_cd">حذف المصطلح</string>
+    <string name="dict_corrected_count_format">اتصلّح %1$d كلمة من قاموس التفتيش</string>
+    <string name="dict_saved_terms_header">المصطلحات المحفوظة (%1$d)</string>
+
+    <!-- Export Overlay Engine («ترقيم وختم الصفحات») & Printing -->
+    <string name="overlay_pos_bottom_right">أسفل اليمين</string>
+    <string name="overlay_pos_bottom_center">أسفل الوسط</string>
+    <string name="overlay_pos_bottom_left">أسفل اليسار</string>
+    <string name="overlay_size_small">صغير</string>
+    <string name="overlay_size_medium">وسط</string>
+    <string name="overlay_size_large">كبير</string>
+    <string name="overlay_target_pdf_only">على الـPDF بس</string>
+    <string name="overlay_target_images_too">على الصور كمان</string>
+    <string name="overlay_action_title">ترقيم وختم الصفحات</string>
+    <string name="overlay_preview_label">معاينة الصفحة الأولى</string>
+    <string name="overlay_preview_updating">جارٍ تحديث المعاينة…</string>
+    <string name="overlay_page_number_toggle">ترقيم الصفحات (صفحة ١ من %1$s)</string>
+    <string name="overlay_position_label">موضع الترقيم</string>
+    <string name="overlay_size_label">حجم الخط</string>
+    <string name="overlay_extra_footer_label">سطر إضافي أسفل الرقم (اختياري)</string>
+    <string name="overlay_extra_footer_hint">مثال: قضية ٩٧٨٦ لسنة ٢٠٢٦ إداري — لجنة ١٠٧</string>
+    <string name="overlay_letterhead_section">ترويسة أعلى الصفحة (اختياري)</string>
+    <string name="overlay_letterhead_line1_label">السطر الأول</string>
+    <string name="overlay_letterhead_line1_hint">مثال: مديرية الشئون الصحية بسوهاج</string>
+    <string name="overlay_letterhead_line2_label">السطر الثاني</string>
+    <string name="overlay_letterhead_line2_hint">مثال: الإدارة العامة للصيدلة</string>
+    <string name="overlay_letterhead_scope_label">تظهر الترويسة في</string>
+    <string name="overlay_letterhead_first_only">أول صفحة بس</string>
+    <string name="overlay_letterhead_all_pages">كل الصفحات</string>
+    <string name="overlay_watermark_label">علامة مائية متتبّعة (اختياري)</string>
+    <string name="overlay_watermark_hint">مثال: نسخة لمكتب النائب العام — ٢٩/١٢/٢٠٢٦</string>
+    <string name="overlay_target_label">مكان التطبيق</string>
+    <string name="overlay_save_apply_button">حفظ وتطبيق</string>
+    <string name="overlay_export_pdf_button">تصدير PDF</string>
+    <string name="overlay_saved_pdf_only_msg">تم حفظ إعدادات الترقيم والختم لتصدير PDF والتنزيلات والطباعة</string>
+    <string name="overlay_applied_images_msg">تم تطبيق الترقيم والختم على صور الصفحات (%1$d صفحة)</string>
+    <string name="overlay_apply_images_error">تعذّر تطبيق الترقيم والختم على الصور</string>
+    <string name="overlay_undo_action">تراجع عن الترقيم</string>
+    <string name="overlay_confirm_undo_title">تراجع عن الترقيم؟</string>
+    <string name="overlay_confirm_undo_message">سيتم إزالة الترقيم والترويسة والعلامة المائية من صور هذا المستند واستعادة الصور السابقة.</string>
+    <string name="overlay_restored_msg">تم التراجع عن الترقيم واستعادة الصور الأصلية</string>
+    <string name="overlay_empty_burn_warning">فعّل الترقيم أو اكتب نصاً في أحد الحقول الأول قبل التطبيق على الصور</string>
+    <string name="overlay_clear_all_button">مسح الكل</string>
+    <string name="overlay_target_pdf_hint">الإعدادات لا تعدّل صور الصفحات وتظهر في PDF والتنزيلات والطباعة فقط.</string>
+    <string name="overlay_target_images_hint">سيتم حرق الترقيم والختم على صور الصفحات نفسها مع إمكانية التراجع لاحقاً.</string>
+    <string name="print_action">طباعة</string>
+    <string name="print_error_generic">تعذّر فتح خدمة الطباعة على هذا الجهاز</string>
+
+    <!-- Encrypted Backup & Restore («نسخة احتياطية») -->
+    <string name="backup_title">نسخة احتياطية</string>
+    <string name="backup_card_desc">احفظ نسخة مشفرة محلياً من المكتبة والتوقيعات والقاموس</string>
+    <string name="backup_last_date_format">آخر نسخة ناجحة: %1$s</string>
+    <string name="backup_never_created">لم يتم إنشاء نسخة احتياطية بعد</string>
+    <string name="backup_local_only_note">التطبيق لا يرفع أي شيء للإنترنت — احتفظ بملف النسخة الاحتياطية وكلمة السر بنفسك.</string>
+    <string name="backup_create_title">إنشاء نسخة</string>
+    <string name="backup_create_desc">ملف واحد مشفّر بكلمة سر (AES-256-GCM) يحتوي المستندات والصفحات والنصوص المستخرجة والتوقيعات والمجلدات وقاموس التفتيش.</string>
+    <string name="backup_create_button">إنشاء نسخة</string>
+    <string name="backup_restore_title">استرجاع من نسخة</string>
+    <string name="backup_restore_desc">اختر ملف نسخة احتياطية بصيغة .ansbak وأدخل كلمة السر لمعاينة محتوياته قبل الدمج أو الاستبدال.</string>
+    <string name="backup_restore_button">استرجاع من نسخة</string>
+    <string name="backup_password_dialog_title">كلمة سر النسخة الاحتياطية</string>
+    <string name="backup_password_min_length_error">كلمة السر لازم تكون ٦ حروف على الأقل</string>
+    <string name="backup_password_mismatch_error">كلمتا السر غير متطابقتين</string>
+    <string name="backup_password_never_stored_note">كلمة السر لا تُحفظ في التطبيق ولا يمكن استرجاع النسخة بدونها.</string>
+    <string name="backup_restore_password_title">فك تشفير النسخة</string>
+    <string name="backup_restore_password_hint">أدخل كلمة السر التي استُخدمت عند إنشاء هذه النسخة الاحتياطية</string>
+    <string name="backup_restore_unlock_button">معاينة المحتويات</string>
+    <string name="backup_progress_creating">جارٍ إنشاء وتشفير النسخة الاحتياطية…</string>
+    <string name="backup_progress_inspecting">جارٍ التحقق وفك تشفير النسخة…</string>
+    <string name="backup_progress_restoring">جارٍ استرجاع البيانات…</string>
+    <string name="backup_success_title">تم إنشاء النسخة الاحتياطية</string>
+    <string name="backup_saved_downloads">تم حفظ الملف في مجلد التنزيلات (Downloads/Ans scan)</string>
+    <string name="backup_saved_saf_prompt">اختر مكان حفظ ملف النسخة الاحتياطية على الجهاز</string>
+    <string name="backup_saved_saf_success">تم حفظ النسخة الاحتياطية في المكان الذي اخترته</string>
+    <string name="backup_saved_saf_cancelled">تم إلغاء الحفظ في التخزين الخارجي، لكن الملف جاهز للمشاركة</string>
+    <string name="backup_share_button">مشاركة النسخة</string>
+    <string name="backup_share_chooser">مشاركة النسخة الاحتياطية</string>
+    <string name="backup_cancelled_message">تم إلغاء العملية</string>
+    <string name="backup_error_empty_library">المكتبة فارغة — لا توجد بيانات لنسخها احتياطياً</string>
+    <string name="backup_error_wrong_format">هذا الملف ليس نسخة احتياطية صالحة من Ans scan أو الإصدار غير مدعوم</string>
+    <string name="backup_error_wrong_password">كلمة السر غلط أو الملف تالف — لم يتم تغيير أي بيانات</string>
+    <string name="backup_error_io">تعذّر إتمام العملية بسبب خطأ في القراءة أو الكتابة</string>
+    <string name="backup_preview_title">معاينة النسخة الاحتياطية</string>
+    <string name="backup_preview_date_label">تاريخ النسخة</string>
+    <string name="backup_preview_docs_label">المستندات</string>
+    <string name="backup_preview_pages_label">الصفحات</string>
+    <string name="backup_preview_trash_label">في سلة المحذوفات</string>
+    <string name="backup_preview_signatures_label">التوقيعات</string>
+    <string name="backup_preview_dict_label">مصطلحات القاموس</string>
+    <string name="backup_restore_merge_button">دمج</string>
+    <string name="backup_restore_replace_button">استبدال كل شيء</string>
+    <string name="backup_replace_confirm_title">استبدال كل البيانات الحالية؟</string>
+    <string name="backup_replace_confirm_message">سيتم مسح جميع المستندات والمجلدات والتوقيعات وسلة المحذوفات الحالية واستبدالها بمحتويات النسخة الاحتياطية فقط. لا يمكن التراجع عن هذا الإجراء.</string>
+    <string name="backup_replace_confirm_button">نعم، استبدل الكل</string>
+    <string name="backup_merge_done">تم دمج محتويات النسخة الاحتياطية بنجاح</string>
+    <string name="backup_replace_done">تم استبدال المكتبة بمحتويات النسخة الاحتياطية بنجاح</string>
+    <string name="backup_restore_failed">تعذّر استرجاع البيانات من النسخة الاحتياطية</string>
+
+    <!-- 30-Day Trash («سلة المحذوفات») -->
+    <string name="trash_title">سلة المحذوفات</string>
+    <string name="trash_entry_subtitle">العناصر المحذوفة تُحفظ لمدة 30 يوماً قبل الحذف النهائي</string>
+    <string name="trash_retention_note">يتم حذف المستندات الموجودة في سلة المحذوفات نهائياً وتلقائياً بعد مرور 30 يوماً من تاريخ حذفها.</string>
+    <string name="trash_empty_title">سلة المحذوفات فارغة</string>
+    <string name="trash_empty_subtitle">أي مستند تحذفه سيظهر هنا لمدة 30 يوماً قبل حذفه نهائياً.</string>
+    <string name="trash_deleted_date_format">تاريخ الحذف: %1$s</string>
+    <string name="trash_days_remaining_format">متبقي %1$d يوم قبل الحذف النهائي</string>
+    <string name="trash_last_day_remaining">سيتم الحذف النهائي خلال أقل من يوم</string>
+    <string name="trash_restore_button">استرجاع</string>
+    <string name="trash_permanent_delete_button">حذف نهائي</string>
+    <string name="trash_restored_message">تم استرجاع المستند إلى المكتبة</string>
+    <string name="trash_permanent_deleted_message">تم حذف المستند نهائياً</string>
+    <string name="trash_purged_auto_message">تم تنظيف %1$d مستندات قديمة من سلة المحذوفات</string>
+    <string name="confirm_permanent_delete_title">حذف نهائي؟</string>
+    <string name="confirm_permanent_delete_message">سيتم حذف «%1$s» وجميع صفحاته نهائياً من الجهاز. لا يمكن التراجع عن هذا الإجراء.</string>
+    <string name="storage_trash_size_label">سلة المحذوفات</string>
+
+    <!-- Biometric Unlock («قفل بالبصمة») -->
+    <string name="biometric_unlock_button">افتح بالبصمة</string>
+    <string name="biometric_prompt_title">فتح المستند المقفول</string>
+    <string name="biometric_prompt_subtitle">استخدم بصمتك أو الوجه لفتح «%1$s»</string>
+    <string name="biometric_prompt_negative">استخدام كلمة السر</string>
+    <string name="biometric_setting_title">افتح المستندات المقفولة بالبصمة</string>
+    <string name="biometric_setting_desc">تبقى كلمة السر متاحة دائماً كخيار بديل ولا تُحفظ في التطبيق</string>
+    <string name="biometric_failed_generic">تعذّر التحقق بالبصمة، يمكنك استخدام كلمة السر</string>
+
+    <!-- 1) Illumination Flattening («توحيد إضاءة الصفحة») -->
+    <string name="tool_flatten_illumination">توحيد إضاءة الصفحة</string>
+    <string name="tool_flatten_illumination_desc">إزالة اختلاف الإضاءة والظلال لتصبح خلفية الورقة بيضاء متساوية مع بقاء الحبر داكناً</string>
+    <string name="flatten_action_menu">توحيد إضاءة الصفحة</string>
+    <string name="flatten_applied_message">تم توحيد إضاءة الصفحة بنجاح</string>
+    <string name="flatten_already_even">الصفحة إضاءتها متساوية أصلاً</string>
+    <string name="flatten_error">تعذّر توحيد إضاءة الصفحة</string>
+    <string name="flatten_page_badge">إضاءة موحّدة</string>
+    <string name="flatten_undo_action">تراجع عن توحيد الإضاءة</string>
+    <string name="flatten_restored_message">تم التراجع عن توحيد الإضاءة واستعادة الصورة السابقة</string>
+    <string name="flatten_no_document">لا توجد مستندات بعد لتوحيد إضاءتها</string>
+    <string name="flatten_progress_title">جارٍ توحيد إضاءة الصفحة…</string>
+
+    <!-- 2) Glare Warning («تحذير الوهج») -->
+    <string name="glare_warning_banner">فيه وهج على الصفحة — جرّب تصوّرها تاني بعيد عن اللمبة</string>
+    <string name="glare_retake_button">إعادة تصوير</string>
+    <string name="glare_thumb_badge_cd">تحذير وهج على هذه الصفحة</string>
+    <string name="glare_retake_replaced">تم استبدال الصفحة بنجاح</string>
+
+    <!-- 3) Auto Orientation («اتجاه الصفحة») -->
+    <string name="auto_rotate_action">صحّح الاتجاه</string>
+    <string name="auto_rotate_progress_title">جارٍ فحص اتجاه الصفحة…</string>
+    <string name="auto_rotate_progress_format">اختبار الزاوية %1$d من %2$d</string>
+    <string name="auto_rotate_applied">تم تصحيح اتجاه الصفحة تلقائياً</string>
+    <string name="auto_rotate_already_correct">الصفحة اتجاهها سليم</string>
+    <string name="auto_rotate_cancelled">تم إلغاء فحص الاتجاه</string>
+    <string name="auto_rotate_error">تعذّر فحص اتجاه الصفحة</string>
+    <string name="auto_rotate_undo_action">تراجع عن تصحيح الاتجاه</string>
+    <string name="auto_rotate_restored">تم التراجع عن تصحيح الاتجاه</string>
+    <string name="auto_rotate_badge">تم تصحيح الاتجاه</string>
+
+    <!-- 4) Import PDF as Pages («PDF كصفحات») -->
+    <string name="tool_import_pdf_pages">PDF كصفحات</string>
+    <string name="tool_import_pdf_pages_desc">استورد صفحات ملف PDF موجود داخل مستند جديد أو مفتوح للتعديل والاستخراج</string>
+    <string name="add_pages_pdf">استيراد PDF كصفحات</string>
+    <string name="pdf_import_preview_title">استيراد PDF كصفحات</string>
+    <string name="pdf_import_preview_count">يحتوي الملف على %1$d صفحة</string>
+    <string name="pdf_import_preview_capped">سيتم استيراد أول %1$d صفحة فقط بسبب الحد الأقصى للمستند (%2$d صفحة)</string>
+    <string name="pdf_import_confirm_button">استيراد %1$d صفحة</string>
+    <string name="pdf_import_progress_title">جارٍ تحويل صفحات PDF…</string>
+    <string name="pdf_import_progress_format">صفحة %1$d من %2$d</string>
+    <string name="pdf_import_success">تم استيراد %1$d صفحة من ملف PDF</string>
+    <string name="pdf_import_cancelled">تم إلغاء الاستيراد ولم تُحفظ أي صفحات غير مكتملة</string>
+    <string name="pdf_import_error_password">ملف PDF محمي بكلمة سر ولا يمكن فتحه</string>
+    <string name="pdf_import_error_unreadable">تعذّر قراءة ملف PDF أو أن الملف تالف</string>
+    <string name="pdf_import_error_limit">المستند وصل للحد الأقصى (%1$d صفحة)</string>
+    <string name="pdf_import_default_name">مستورد PDF</string>
+
+    <!-- 5) Rapid Batch Capture («كمّل مسح») -->
+    <string name="continue_scan_button">كمّل مسح</string>
+    <string name="review_done_button">تم</string>
+    <string name="after_scan_setting_title">بعد المسح</string>
+    <string name="after_scan_setting_desc">اختر ماذا يحدث تلقائياً فور انتهاء جلسة المسح</string>
+    <string name="after_scan_open_review">افتح المراجعة</string>
+    <string name="after_scan_continue_scanning">كمّل مسح على طول</string>
+
+    <!-- Official-Paper Tool 1: Redaction («تظليل البيانات») -->
+    <string name="tool_redaction">تظليل البيانات</string>
+    <string name="tool_redaction_desc">غطّي الأسماء والأرقام الحساسة بمربعات سوداء تتحرق جوه النسخة الجديدة</string>
+    <string name="redaction_screen_title">تظليل البيانات</string>
+    <string name="redaction_hint">اسحب على الصفحة لرسم مربع أسود — اضغط على أي مربع عشان تحركه أو تغيّر حجمه</string>
+    <string name="redaction_undo_box">تراجع عن التظليل</string>
+    <string name="redaction_clear_all">امسح الكل</string>
+    <string name="redaction_delete_box">شيل المربع</string>
+    <string name="redaction_save_copy_button">حفظ كنسخة جديدة</string>
+    <string name="redaction_export_pdf_button">تصدير PDF مظلّل</string>
+    <string name="redaction_boxes_count">%1$d مربع تظليل</string>
+    <string name="redaction_no_boxes_error">ارسم مربع أسود واحد على الأقل الأول</string>
+    <string name="redaction_saved_copy_success">تم حفظ نسخة جديدة مظلّلة بدون ما نعدّل الأصل</string>
+    <string name="redaction_pdf_saved_success">تم تصدير PDF مظلّل — البيانات المخفية اتحذفت من الملف</string>
+    <string name="redaction_save_error">ما قدرناش نحفظ النسخة المظلّلة</string>
+    <string name="redaction_copy_suffix">مظلّل</string>
+    <string name="redaction_honest_note">المربعات بتتحرق جوه البيكسلات في نسخة جديدة، والأصل بيفضل زي ما هو</string>
+    <string name="redaction_no_document">ما فيش مستندات لسه عشان تظلّلها</string>
+    <string name="redaction_pick_pdf_page">استورد صفحة من PDF</string>
+    <string name="redaction_pick_doc_title">اختار مستند للتظليل</string>
+
+    <!-- Official-Paper Tool 2: Case Bundle («ملف القضية») -->
+    <string name="tool_case_bundle">ملف القضية</string>
+    <string name="tool_case_bundle_desc">اجمع كذا مستند في ملف PDF واحد بيبدأ بصفحة «فهرس الملف» بأرقام الصفحات</string>
+    <string name="case_bundle_screen_title">ملف القضية</string>
+    <string name="case_bundle_name_label">اسم الملف</string>
+    <string name="case_bundle_default_name">ملف القضية</string>
+    <string name="case_bundle_date_label">التاريخ</string>
+    <string name="case_bundle_pick_hint">اختار المستندات ورتبها زي ما تحب تظهر في الفهرس</string>
+    <string name="case_bundle_selected_summary">مختار %1$d مستند • %2$d صفحة (ومعاهم الفهرس)</string>
+    <string name="case_bundle_move_up">فوق</string>
+    <string name="case_bundle_move_down">تحت</string>
+    <string name="case_bundle_export_button">صدّر PDF بالفهرس</string>
+    <string name="case_bundle_empty_selection">اختار مستند واحد على الأقل الأول</string>
+    <string name="case_bundle_no_unlocked_docs">ما فيش مستندات مفتوحة متاحة — افتح المستندات المقفولة الأول</string>
+    <string name="case_bundle_index_title">فهرس الملف</string>
+    <string name="case_bundle_index_col_num">م</string>
+    <string name="case_bundle_index_col_item">المستند</string>
+    <string name="case_bundle_index_col_pages">الصفحات</string>
+    <string name="case_bundle_index_total">إجمالي الصفحات: %1$s صفحة (شاملة الفهرس)</string>
+    <string name="case_bundle_page_single">ص %1$s</string>
+    <string name="case_bundle_page_range">ص %1$s – %2$s</string>
+    <string name="case_bundle_progress_title">بنجهّز ملف القضية…</string>
+    <string name="case_bundle_progress_format">بنضيف مستند %1$d من %2$d</string>
+    <string name="case_bundle_result_title">ملف القضية جاهز</string>
+    <string name="case_bundle_result_summary">%1$d مستند • %2$d صفحة فهرس • إجمالي %3$d صفحة</string>
+    <string name="case_bundle_saved_downloads">تم حفظ ملف القضية في التنزيلات</string>
+    <string name="case_bundle_export_error">ما قدرناش نعمل ملف القضية، جرّب تاني</string>
+    <string name="case_bundle_batch_action">ملف القضية</string>
+    <string name="share_case_bundle_chooser">مشاركة ملف القضية</string>
+
+    <!-- Official-Paper Tool 3: Receipt of Original («استلمت الأصل») -->
+    <string name="tool_receipt">استلمت الأصل</string>
+    <string name="tool_receipt_desc">اعمل إيصال استلام أصل بتوقيع المستلم وضيفه في أول أو آخر المستند</string>
+    <string name="receipt_screen_title">إيصال استلمت الأصل</string>
+    <string name="receipt_form_title">بيانات الإيصال</string>
+    <string name="receipt_header_title">إيصال استلام أصل مستند</string>
+    <string name="receipt_receiver_name_label">اسم المستلم</string>
+    <string name="receipt_receiver_title_label">الصفة</string>
+    <string name="receipt_date_label">التاريخ</string>
+    <string name="receipt_doc_desc_label">وصف المستند</string>
+    <string name="receipt_page_count_label">عدد الصفحات</string>
+    <string name="receipt_signature_label">التوقيع</string>
+    <string name="receipt_signature_hint">وقّع هنا بإصبعك</string>
+    <string name="receipt_placement_label">مكان الإيصال</string>
+    <string name="receipt_place_first">الإيصال في الأول</string>
+    <string name="receipt_place_last">الإيصال في الآخر</string>
+    <string name="receipt_save_new_doc">حفظ كنسخة جديدة بالإيصال</string>
+    <string name="receipt_export_pdf">تصدير PDF بالإيصال</string>
+    <string name="receipt_export_image">حفظ صورة الإيصال</string>
+    <string name="receipt_saved_list_title">إيصالات محفوظة (لإعادة الاستخدام)</string>
+    <string name="receipt_saved_empty">لسه ما حفظتش إيصالات — أي إيصال بتعمله بيتحفظ هنا عشان تستخدم بياناته تاني</string>
+    <string name="receipt_reuse_button">استخدم البيانات</string>
+    <string name="receipt_delete_button">امسح الإيصال</string>
+    <string name="receipt_validation_name">اكتب اسم المستلم الأول</string>
+    <string name="receipt_validation_desc">اكتب وصف المستند الأول</string>
+    <string name="receipt_saved_copy_success">تم حفظ نسخة جديدة من المستند ومعاها إيصال «استلمت الأصل»</string>
+    <string name="receipt_pdf_success">تم تجهيز ملف PDF بالإيصال</string>
+    <string name="receipt_image_success">تم حفظ صورة الإيصال في التنزيلات</string>
+    <string name="receipt_error">ما قدرناش نعمل الإيصال، جرّب تاني</string>
+    <string name="receipt_copy_suffix">بإيصال استلام</string>
+    <string name="receipt_statement_line">أقرّ أنا الموقّع أدناه بأنني استلمت أصل المستند المذكور بياناته كاملةً وسليماً.</string>
+    <string name="receipt_page_label">إيصال</string>
+    <string name="receipt_deleted_message">تم مسح الإيصال المحفوظ</string>
+    <string name="receipt_no_doc_standalone_note">مفيش مستند مفتوح دلوقتي — الإيصال هيتحفظ كمستند جديد أو صورة/PDF لوحده</string>
+
+    <!-- Official-Paper Tool 4: Text Stamp Library («مكتبة الأختام») -->
+    <string name="tool_stamp_library">مكتبة الأختام</string>
+    <string name="tool_stamp_library_desc">اعمل أختام نصية جاهزة واحفظها وحطها على أي صفحة بتحريك وتكبير وتدوير</string>
+    <string name="stamp_lib_screen_title">مكتبة الأختام</string>
+    <string name="stamp_lib_place_title">مكان الختم</string>
+    <string name="stamp_lib_create_button">ختم جديد</string>
+    <string name="stamp_lib_dialog_title">إنشاء ختم جديد</string>
+    <string name="stamp_lib_name_label">اسم الختم</string>
+    <string name="stamp_lib_text_label">الكلام اللي جوه الختم</string>
+    <string name="stamp_lib_color_label">لون الختم</string>
+    <string name="stamp_color_red">أحمر</string>
+    <string name="stamp_color_blue">أزرق</string>
+    <string name="stamp_color_black">أسود</string>
+    <string name="stamp_color_green">أخضر</string>
+    <string name="stamp_lib_delete_button">امسح الختم</string>
+    <string name="stamp_lib_use_button">حط على الصفحة</string>
+    <string name="stamp_lib_save_button">احفظ الختم</string>
+    <string name="stamp_lib_saved_message">تم حفظ الختم في المكتبة</string>
+    <string name="stamp_lib_deleted_message">تم مسح الختم</string>
+    <string name="stamp_lib_validation_error">اكتب اسم الختم والنص اللي جواه الأول</string>
+    <string name="stamp_lib_empty">ما فيش أختام محفوظة — اعمل ختم جديد من الزر فوق</string>
+    <string name="stamp_lib_default_1">تم الاطلاع</string>
+    <string name="stamp_lib_default_2">صورة طبق الأصل</string>
+    <string name="stamp_lib_default_3">لا يُعتمد إلا بالختم الأصلي</string>
+    <string name="stamp_lib_placement_hint">اسحب للتحريك، وقرّب أو دوّر بإصبعين — الختم بيتحرق جوه الصفحة</string>
+    <string name="stamp_lib_rotate_left">لف شمال</string>
+    <string name="stamp_lib_rotate_right">لف يمين</string>
+    <string name="stamp_lib_applied_message">تم حرق الختم جوه الصفحة</string>
+    <string name="stamp_lib_apply_error">ما قدرناش نحط الختم على الصفحة</string>
+    <string name="stamp_lib_undo_action">تراجع عن الختم</string>
+    <string name="stamp_lib_restored_message">تم التراجع عن الختم ورجعنا الصفحة زي الأول</string>
+    <string name="stamp_lib_page_badge">مختومة بختم نصي</string>
+    <string name="stamp_lib_no_doc_hint">عشان تحط ختم على صفحة، افتح أي مستند واختار «مكتبة الأختام» من القائمة، أو هيفتح آخر مستند.</string>
+
+    <!-- Batch Tool 1: Version Compare («مقارنة نسختين») -->
+    <string name="tool_compare_versions">مقارنة نسختين</string>
+    <string name="tool_compare_versions_desc">قارن بين صفحتين أو صورتين وبيّن أماكن الاختلاف ونسبته</string>
+    <string name="compare_screen_title">مقارنة نسختين</string>
+    <string name="compare_version_a_label">النسخة الأولى</string>
+    <string name="compare_version_b_label">النسخة التانية</string>
+    <string name="compare_pick_library">من المكتبة</string>
+    <string name="compare_pick_gallery">من الصور</string>
+    <string name="compare_not_selected">لسه ما اخترتش</string>
+    <string name="compare_pick_doc_title">اختار مستند</string>
+    <string name="compare_pick_page_title">اختار صفحة من «%1$s»</string>
+    <string name="compare_page_item_label">صفحة %1$d</string>
+    <string name="compare_no_unlocked_docs">ما فيش مستندات مفتوحة في المكتبة — تقدر تختار من الصور</string>
+    <string name="compare_mode_side_by_side">جنب بعض</string>
+    <string name="compare_mode_slider">شريط سحب</string>
+    <string name="compare_show_diff_toggle">بيّن الاختلافات</string>
+    <string name="compare_run_button">قارن دلوقتي</string>
+    <string name="compare_running">بنقارن الصورتين…</string>
+    <string name="compare_identical_exact">الصفحتين نفس المقاس ومتطابقتين بالظبط — مفيش أي اختلاف</string>
+    <string name="compare_diff_percent_line">نسبة الاختلاف: %1$s٪</string>
+    <string name="compare_diff_resized_note">المقاس الأصلي كان مختلف — ظبطنا التانية على مقاس الأولى عشان نقارن</string>
+    <string name="compare_save_button">احفظ المقارنة</string>
+    <string name="compare_save_image">حفظ كصورة</string>
+    <string name="compare_save_pdf">حفظ PDF</string>
+    <string name="compare_saved_image_success">تم حفظ صورة المقارنة في التنزيلات</string>
+    <string name="compare_saved_pdf_success">تم حفظ PDF المقارنة</string>
+    <string name="compare_error_load">ما قدرناش نقرأ واحدة من الصورتين، جرّب غيرها</string>
+    <string name="compare_error_save">ما قدرناش نحفظ المقارنة، جرّب تاني</string>
+    <string name="compare_pdf_title">تقرير مقارنة نسختين</string>
+    <string name="compare_pick_both_hint">اختار النسخة الأولى والنسخة التانية عشان نبدأ المقارنة</string>
+    <string name="compare_slider_hint">اسحب الشريط عشان تقارن بين النسختين</string>
+    <string name="compare_diff_overlay_label">الأماكن الملوّنة بالأحمر هي مناطق الاختلاف</string>
+    <string name="compare_page_suffix">ص%1$d</string>
+
+    <!-- Batch Tool 2: Correspondence Tracker («دفتر متابعة») -->
+    <string name="tool_correspondence">دفتر متابعة</string>
+    <string name="tool_correspondence_desc">سجّل الصادر والوارد وحالة الردود وصدّر الدفتر PDF أو Excel</string>
+    <string name="corr_screen_title">دفتر متابعة</string>
+    <string name="corr_summary_line">صادر: %1$s — وارد: %2$s — منتظر رد: %3$s</string>
+    <string name="corr_search_hint">دوّر بالرقم أو الموضوع أو الجهة</string>
+    <string name="corr_filter_all">الكل</string>
+    <string name="corr_type_outgoing">صادر</string>
+    <string name="corr_type_incoming">وارد</string>
+    <string name="corr_status_awaiting">منتظر رد</string>
+    <string name="corr_status_replied">تم الرد</string>
+    <string name="corr_status_closed">مغلق</string>
+    <string name="corr_sort_newest">الأحدث الأول</string>
+    <string name="corr_sort_oldest">الأقدم الأول</string>
+    <string name="corr_add_button">قيد جديد</string>
+    <string name="corr_add_title">إضافة خطاب للدفتر</string>
+    <string name="corr_edit_title">تعديل بيانات الخطاب</string>
+    <string name="corr_field_type">النوع</string>
+    <string name="corr_field_number">الرقم</string>
+    <string name="corr_field_date">التاريخ</string>
+    <string name="corr_field_entity">الجهة</string>
+    <string name="corr_field_subject">الموضوع</string>
+    <string name="corr_field_attachments">المرفقات</string>
+    <string name="corr_field_status">الحالة</string>
+    <string name="corr_field_notes">ملاحظات</string>
+    <string name="corr_pick_date">اختار التاريخ</string>
+    <string name="corr_validation_required">اكتب الرقم أو الموضوع والجهة الأول</string>
+    <string name="corr_empty_title">الدفتر فاضي دلوقتي</string>
+    <string name="corr_empty_subtitle">اضغط «قيد جديد» عشان تسجّل أول خطاب صادر أو وارد</string>
+    <string name="corr_no_results">ما فيش نتائج مطابقة للبحث أو التصفية</string>
+    <string name="corr_delete_title">مسح القيد؟</string>
+    <string name="corr_delete_message">متأكد إنك عايز تمسح خطاب «%1$s» من دفتر المتابعة؟</string>
+    <string name="corr_saved_message">تم حفظ القيد في دفتر المتابعة</string>
+    <string name="corr_updated_message">تم تعديل القيد</string>
+    <string name="corr_deleted_message">تم مسح القيد من الدفتر</string>
+    <string name="corr_export_pdf">تصدير PDF</string>
+    <string name="corr_export_xlsx">تصدير Excel</string>
+    <string name="corr_export_empty">مفيش قيود تتصدّر — أضف خطاب واحد على الأقل</string>
+    <string name="corr_export_pdf_success">تم تصدير دفتر المتابعة كملف PDF</string>
+    <string name="corr_export_xlsx_success">تم تصدير دفتر المتابعة كملف Excel (.xlsx)</string>
+    <string name="corr_export_error">ما قدرناش نصدّر الدفتر، جرّب تاني</string>
+    <string name="corr_pdf_title">دفتر متابعة الصادر والوارد</string>
+    <string name="corr_xlsx_sheet_name">دفتر المتابعة</string>
+
+    <!-- Batch Tool 3: Inspection Report Templates («قوالب المرور») -->
+    <string name="tool_inspection_templates">قوالب المرور</string>
+    <string name="tool_inspection_templates_desc">محاضر مرور وإنذارات ومحاضر إتلاف جاهزة للتعبئة والطباعة وتقدر تعمل قوالبك</string>
+    <string name="tmpl_screen_title">قوالب المرور</string>
+    <string name="tmpl_tab_templates">القوالب</string>
+    <string name="tmpl_tab_records">المحاضر المحفوظة</string>
+    <string name="tmpl_builtin_badge">قالب جاهز</string>
+    <string name="tmpl_custom_badge">قالب مخصص</string>
+    <string name="tmpl_default_visit_name">محضر مرور على صيدلية</string>
+    <string name="tmpl_default_warning_name">إنذار</string>
+    <string name="tmpl_default_destruction_name">محضر إتلاف</string>
+    <string name="tmpl_field_facility_name">اسم المنشأة</string>
+    <string name="tmpl_field_address">العنوان</string>
+    <string name="tmpl_field_license_number">رقم الترخيص</string>
+    <string name="tmpl_field_date">التاريخ</string>
+    <string name="tmpl_field_inspector_name">اسم المفتش</string>
+    <string name="tmpl_field_notes">الملاحظات</string>
+    <string name="tmpl_field_decision">قرار / إجراء</string>
+    <string name="tmpl_field_signature">التوقيع</string>
+    <string name="tmpl_checklist_title">قائمة المخالفات / البنود</string>
+    <string name="tmpl_create_custom_button">قالب جديد</string>
+    <string name="tmpl_create_custom_title">إنشاء قالب مخصص</string>
+    <string name="tmpl_custom_name_label">اسم القالب</string>
+    <string name="tmpl_custom_fields_label">اختار الحقول اللي تحب تكون في القالب</string>
+    <string name="tmpl_custom_checklist_label">بنود قائمة المراجعة (سطر لكل بند - اختياري)</string>
+    <string name="tmpl_custom_validation">اكتب اسم القالب واختار حقل واحد على الأقل</string>
+    <string name="tmpl_custom_saved">تم حفظ القالب المخصص</string>
+    <string name="tmpl_delete_template_title">مسح القالب؟</string>
+    <string name="tmpl_delete_template_message">متأكد إنك عايز تمسح قالب «%1$s»؟ المحاضر المحفوظة قبل كده مش هتتمسح.</string>
+    <string name="tmpl_deleted_template">تم مسح القالب</string>
+    <string name="tmpl_fill_button">عبّي المحضر</string>
+    <string name="tmpl_save_record_button">احفظ المحضر</string>
+    <string name="tmpl_export_pdf_button">تصدير PDF</string>
+    <string name="tmpl_print_button">طباعة</string>
+    <string name="tmpl_record_saved">تم حفظ المحضر في المحاضر المحفوظة</string>
+    <string name="tmpl_record_pdf_success">تم تصدير المحضر كملف PDF</string>
+    <string name="tmpl_record_error">ما قدرناش نعمل ملف الـPDF، جرّب تاني</string>
+    <string name="tmpl_record_empty">لسه ما حفظتش أي محاضر — اختار قالب وعبّيه</string>
+    <string name="tmpl_delete_record_title">مسح المحضر؟</string>
+    <string name="tmpl_delete_record_message">متأكد إنك عايز تمسح محضر «%1$s»؟</string>
+    <string name="tmpl_record_deleted">تم مسح المحضر</string>
+    <string name="tmpl_violations_count">%1$d بند محدد</string>
+    <string name="tmpl_fields_count">%1$d حقل</string>
+    <string name="tmpl_pdf_checked_section">البنود / المخالفات المرصودة</string>
+    <string name="tmpl_pdf_unchecked_section">بنود سليمة / غير مرصودة</string>
+    <string name="tmpl_pdf_no_checked">لم تُرصد أي مخالفات من القائمة</string>
+    <string name="tmpl_pdf_signature_title">توقيع المفتش / المقر</string>
+
+    <!-- Batch: Auto Naming («تسمية تلقائية») -->
+    <string name="auto_name_setting_title">تسمية الملفات تلقائياً</string>
+    <string name="auto_name_setting_desc">اختار الطريقة اللي التطبيق يسمّي بيها أي مستند جديد لما تحفظه</string>
+    <string name="auto_name_mode_type_date">بالنوع والتاريخ</string>
+    <string name="auto_name_mode_ocr_line">بأول سطر من النص</string>
+    <string name="auto_name_mode_entity_number">بالجهة والرقم</string>
+    <string name="auto_name_mode_ask">اسألني كل مرة</string>
+    <string name="auto_name_default_type_label">نوع المستند الافتراضي (للتسمية بالنوع والتاريخ)</string>
+    <string name="auto_name_example_format">مثال: %1$s</string>
+    <string name="auto_name_ocr_fallback_note">لو لسه ما استخرجتش نص من الورقة هيتسمّى بالتاريخ تلقائياً</string>
+    <string name="auto_name_ask_title">تسمية المستند قبل الحفظ</string>
+    <string name="auto_name_entity_dialog_title">الجهة والرقم</string>
+    <string name="auto_name_entity_label">الجهة (اختياري)</string>
+    <string name="auto_name_number_label">الرقم (اختياري)</string>
+    <string name="auto_name_save_button">احفظ</string>
+
+    <!-- Batch: Tags («التاجات») -->
+    <string name="tags_action">التاجات</string>
+    <string name="tags_manage_title">إدارة التاجات</string>
+    <string name="tags_manage_desc">صنّف مستنداتك بعلامات زي «صيدلية النور» أو «مرور» أو «مهم» وفلتر بيها</string>
+    <string name="tags_add_label">تاج جديد</string>
+    <string name="tags_add_button">إضافة</string>
+    <string name="tags_existing_label">تاجات مستخدمة قبل كده</string>
+    <string name="tags_current_on_doc">تاجات المستند الحالي</string>
+    <string name="tags_none_on_doc">مفيش تاجات على المستند ده لسه</string>
+    <string name="tags_empty_title">مفيش تاجات لسه</string>
+    <string name="tags_empty_subtitle">افتح قائمة أي مستند واختار «التاجات» عشان تضيف علامات لتنظيم ملفاتك</string>
+    <string name="tags_filter_clear">كل التاجات</string>
+    <string name="tags_doc_count_format">%1$d مستند</string>
+    <string name="tags_rename_title">تغيير اسم التاج</string>
+    <string name="tags_rename_hint">الاسم الجديد للتاج</string>
+    <string name="tags_renamed_message">تم تغيير اسم التاج في كل المستندات</string>
+    <string name="tags_delete_title">مسح التاج؟</string>
+    <string name="tags_delete_message">التاج «%1$s» هيتشال من كل المستندات بس — المستندات نفسها مش هتتمسح.</string>
+    <string name="tags_deleted_message">تم مسح التاج من المستندات</string>
+    <string name="tags_saved_message">تم تحديث تاجات المستند</string>
+    <string name="tags_already_exists">في تاج تاني بنفس الاسم</string>
+
+    <!-- Batch: Folder Templates («قوالب المجلدات») -->
+    <string name="folder_templates_title">قوالب المجلدات</string>
+    <string name="folder_templates_desc">احفظ تقسيمة مجلداتك كقالب وأنشئ مجموعة كاملة بضغطة واحدة أو جوّه أي مجلد موجود</string>
+    <string name="folder_tmpl_save_current">احفظ الهيكل الحالي كقالب</string>
+    <string name="folder_tmpl_save_subtree">احفظ «%1$s» كقالب</string>
+    <string name="folder_tmpl_create_manual">قالب جديد بالكتابة</string>
+    <string name="folder_tmpl_name_label">اسم القالب</string>
+    <string name="folder_tmpl_paths_label">المجلدات الفرعية (سطر لكل مجلد — استخدم / للتفريع)</string>
+    <string name="folder_tmpl_paths_hint">محاضر\nإنذارات\nمراسلات</string>
+    <string name="folder_tmpl_saved">تم حفظ قالب المجلدات</string>
+    <string name="folder_tmpl_empty_title">مفيش قوالب مجلدات لسه</string>
+    <string name="folder_tmpl_empty_subtitle">احفظ تقسيمة مجلداتك الحالية كقالب أو اعمل قالب جديد بالكتابة عشان تكرره بسهولة</string>
+    <string name="folder_tmpl_no_folders_error">مفيش مجلدات حالياً عشان تحفظها كقالب — اعمل مجلدات الأول أو اكتب القالب يدوي</string>
+    <string name="folder_tmpl_validation">اكتب اسم القالب ومجلد واحد على الأقل</string>
+    <string name="folder_tmpl_apply_button">طبّق القالب</string>
+    <string name="folder_tmpl_apply_inside_action">طبّق قالب مجلدات هنا</string>
+    <string name="folder_tmpl_apply_dialog_title">تطبيق قالب «%1$s»</string>
+    <string name="folder_tmpl_apply_mode_new">مجموعة جديدة في الرئيسي</string>
+    <string name="folder_tmpl_apply_mode_inside">جوّه مجلد موجود</string>
+    <string name="folder_tmpl_root_name_label">اسم المجلد الرئيسي الجديد</string>
+    <string name="folder_tmpl_pick_parent_label">اختار المجلد اللي يتعمل جواه</string>
+    <string name="folder_tmpl_applied_format">تم إنشاء %1$d مجلد من القالب</string>
+    <string name="folder_tmpl_applied_none">كل مجلدات القالب دي موجودة بالفعل</string>
+    <string name="folder_tmpl_delete_title">مسح القالب؟</string>
+    <string name="folder_tmpl_delete_message">متأكد إنك عايز تمسح قالب «%1$s»؟ المجلدات اللي اتعملت قبل كده مش هتتمسح.</string>
+    <string name="folder_tmpl_deleted">تم مسح القالب</string>
+    <string name="folder_tmpl_count_format">%1$d مجلد</string>
+    <string name="folder_up_parent">رجوع للمجلد الأعلى</string>
+    <string name="folder_create_subfolder">مجلد فرعي</string>
+    <string name="folder_subfolders_label">مجلدات فرعية</string>
+
+    <!-- Batch: Archive («الأرشيف») -->
+    <string name="archive_title">الأرشيف</string>
+    <string name="archive_action">أرشفة</string>
+    <string name="archive_restore_action">رجّع من الأرشيف</string>
+    <string name="archive_entry_subtitle">مستندات ومجلدات مخبية بأمان وتقدر ترجّعها مكانها في أي وقت</string>
+    <string name="archive_desc">الأرشفة غير سلة المحذوفات: الملفات بتفضل محفوظة بكل بياناتها ومش بتظهر في المكتبة أو البحث لحد ما ترجّعها</string>
+    <string name="archive_folders_section">مجلدات مؤرشفة</string>
+    <string name="archive_docs_section">مستندات مؤرشفة</string>
+    <string name="archive_empty_title">الأرشيف فاضي</string>
+    <string name="archive_empty_subtitle">استخدم «أرشفة» من قائمة أي مستند أو مجلد عشان تخبّيه هنا وترجّعه وقت ما تحتاج</string>
+    <string name="archive_doc_done">تم نقل المستند للأرشيف</string>
+    <string name="archive_batch_done">تم أرشفة %1$d مستند</string>
+    <string name="archive_folder_done">تم أرشفة مجلد «%1$s»</string>
+    <string name="archive_doc_restored">تم استرجاع المستند من الأرشيف</string>
+    <string name="archive_folder_restored">تم استرجاع مجلد «%1$s» من الأرشيف</string>
+    <string name="archive_date_format">تاريخ الأرشفة: %1$s</string>
+    <string name="archive_folder_docs_count">%1$d مستند جواه</string>
+    <string name="archive_confirm_folder_title">أرشفة المجلد؟</string>
+    <string name="archive_confirm_folder_message">هيتأرشف مجلد «%1$s» وكل المجلدات الفرعية والمستندات اللي جواه. تقدر ترجّعهم كلهم من «الأرشيف» في أي وقت.</string>
+    <string name="storage_archived_label">مستندات في الأرشيف</string>
+    <string name="folder_archived_locked_blocked">فيه مستند مقفول جوه المجلد ده — افتحه أو شيل القفل الأول قبل ما تأرشف المجلد</string>
+
+    <!-- Batch: Duplicate Finder («كشف المكرر») -->
+    <string name="tool_duplicates_title">كشف المكرر</string>
+    <string name="tool_duplicates_desc">افحص مكتبتك واكتشف الملفات والصور المكررة ووفر مساحة في جهازك</string>
+    <string name="duplicates_screen_title">المكرر</string>
+    <string name="duplicates_match_exact">تطابق تام في الملفات</string>
+    <string name="duplicates_match_perceptual">نفس الصورة أو الورقة</string>
+    <string name="duplicates_scanning">جاري فحص المستندات بحثاً عن الملفات المكررة...</string>
+    <string name="duplicates_summary_line">لقينا %1$d مستند مكرر واخدين %2$s من المساحة</string>
+    <string name="duplicates_rescan_button">إعادة الفحص</string>
+    <string name="duplicates_keep_one_button">احتفظ بواحد بس</string>
+    <string name="duplicates_keep_one_confirm_title">الاحتفاظ بنسخة واحدة؟</string>
+    <string name="duplicates_keep_one_confirm_message">هيتم الاحتفاظ بأول نسخة «%1$s» ونقل النسخ التانية (%2$d مستند) لسلة المحذوفات.</string>
+    <string name="duplicates_keep_one_action">احتفظ بواحد</string>
+    <string name="duplicates_delete_copy_title">مسح النسخة المكررة؟</string>
+    <string name="duplicates_delete_copy_message">متأكد إنك عايز تنقل النسخة «%1$s» لسلة المحذوفات؟</string>
+    <string name="duplicates_deleted_snackbar">تم نقل النسخة المكررة لسلة المحذوفات</string>
+    <string name="duplicates_kept_one_snackbar">تم الاحتفاظ بنسخة واحدة ونقل الباقي لسلة المحذوفات</string>
+    <string name="duplicates_empty_title">مفيش ملفات مكررة</string>
+    <string name="duplicates_empty_subtitle">مكتبتك نظيفة ومفيش أي مستندات أو صور مكررة في الملفات</string>
+    <string name="duplicates_original_badge">النسخة الأصلية</string>
+    <string name="duplicates_copy_badge">نسخة مكررة</string>
+    <string name="duplicates_group_title">مجموعة مكررة (%1$d نسخ)</string>
+
+    <!-- Batch: Folder as ZIP («مجلد كـZIP») -->
+    <string name="export_zip_action">صدّر كـZIP</string>
+    <string name="export_zip_progress_title">جاري إنشاء ملف الـZIP...</string>
+    <string name="export_zip_progress_doc">معالجة مستند %1$d من %2$d: %3$s</string>
+    <string name="export_zip_locked_title">ملفات مقفولة في التصدير</string>
+    <string name="export_zip_locked_message">فيه %1$d مستند مقفول بكلمة سر. تحب نتخطاهم ونصدّر باقي الملفات، ولا تلغي وتفتحهم الأول؟</string>
+    <string name="export_zip_skip_locked">تخطى المقفول وكمل</string>
+    <string name="export_zip_empty_folder">المجلد ده فاضي مفيهوش مستندات تتصدّر</string>
+    <string name="export_zip_all_locked_error">كل المستندات المختارة مقفولة — مفيش ملفات لتصديرها</string>
+    <string name="export_zip_result_title">تم تجهيز ملف الـZIP</string>
+    <string name="export_zip_result_desc">الأرشيف جاهز، وتقدر تشاركه مباشرة</string>
+    <string name="export_zip_result_stats">الحجم: %1$s • %2$d مستند</string>
+    <string name="export_zip_saved_downloads">تم حفظ ملف الـZIP في التنزيلات</string>
+    <string name="export_zip_share_button">مشاركة الـZIP</string>
+    <string name="export_zip_skipped_locked_note">(تم تخطي %1$d مستند مقفول)</string>
+    <string name="export_zip_error">حصل خطأ ومقدرناش نعمل ملف الـZIP</string>
+    <string name="share_zip_chooser">مشاركة ملف الـZIP</string>
+
+    <!-- Batch: Last Work («آخر شغل») -->
+    <string name="last_work_title">آخر شغل</string>
+    <string name="last_work_continue_button">كمّل</string>
+    <string name="last_work_recent_docs_section">آخر المستندات</string>
+    <string name="last_work_empty_title">لسه مفيش شغل</string>
+    <string name="last_work_empty_subtitle">أي مستند تمسحه أو تعدّله أو تستخرج منه نص هيظهر هنا عشان ترجعله بضغطة واحدة</string>
+    <string name="last_work_action_scan">مسح ضوئي</string>
+    <string name="last_work_action_edit">تعديل</string>
+    <string name="last_work_action_ocr">استخراج نص</string>
+    <string name="last_work_action_export">تصدير</string>
+    <string name="done_action">تم</string>
+    <string name="widget_last_work_title">Ans scan — آخر شغل</string>
+
+    <!-- Batch: Compress to Target Size («ضغط لحجم معين») -->
+    <string name="compress_size_action">اضغط لحجم</string>
+    <string name="compress_size_dialog_title">ضغط الـPDF لحجم معين</string>
+    <string name="compress_size_presets_label">اختار الحجم المطلوب:</string>
+    <string name="compress_size_preset_1">1 ميجا</string>
+    <string name="compress_size_preset_2">2 ميجا</string>
+    <string name="compress_size_preset_5">5 ميجا</string>
+    <string name="compress_size_preset_10">10 ميجا</string>
+    <string name="compress_size_custom_label">أو اكتب حجم مخصص (بالميجابايت)</string>
+    <string name="compress_size_custom_hint">مثلاً 1.5</string>
+    <string name="compress_size_invalid_target">اكتب رقم صحيح للحجم بين 0.1 و 250 ميجابايت</string>
+    <string name="compress_size_start_button">اضغط الآن</string>
+    <string name="compress_size_progress_title">جاري ضغط ملف الـPDF...</string>
+    <string name="compress_size_progress_pass">محاولة %1$d من %2$d — صفحة %3$d من %4$d</string>
+    <string name="compress_size_success_title">تم ضغط الملف بنجاح</string>
+    <string name="compress_size_success_summary">الحجم المطلوب: %1$s\nالحجم الفعلي بعد الضغط: %2$s (%3$d صفحة)</string>
+    <string name="compress_size_unreachable_title">مقدرناش نوصل للحجم المطلوب</string>
+    <string name="compress_size_unreachable_summary">الوصول لحجم %1$s هيخرّب وضوح النص في الصفحات (%2$d صفحة).\nأصغر حجم مقروء قدرنا نوصله هو %3$s.</string>
+    <string name="compress_size_save_smallest_button">احفظ أصغر حجم (%1$s)</string>
+    <string name="compress_size_share_smallest_button">مشاركة أصغر حجم</string>
+    <string name="compress_size_discard_button">تجاهل</string>
+    <string name="compress_size_saved_downloads">تم حفظ الملف المضغوط في التنزيلات (%1$s)</string>
+    <string name="compress_size_error">مقدرناش نضغط الملف — جرّب تاني</string>
+    <string name="compress_size_mb_format">%1$.2f ميجا</string>
+    <string name="compress_size_kb_format">%1$d ك.ب</string>
+
+    <!-- Batch: Merge & Split («دمج وتقسيم») -->
+    <string name="tool_merge_split">دمج وتقسيم</string>
+    <string name="tool_merge_split_desc">اجمع مستندات أو صفحات في ملف PDF واحد بترتيبك، أو قسّم مستند لعدة ملفات</string>
+    <string name="merge_split_title">دمج وتقسيم</string>
+    <string name="merge_tab_title">دمج</string>
+    <string name="split_tab_title">تقسيم</string>
+    <string name="merge_output_name_label">اسم الملف الناتج</string>
+    <string name="merge_default_output_name">ملف_مدمج_%1$s</string>
+    <string name="merge_add_doc_button">أضف مستند كامل</string>
+    <string name="merge_add_pages_button">أضف صفحات محددة</string>
+    <string name="merge_empty_hint">اختار مستندات أو صفحات من مكتبتك عشان تدمجهم في ملف PDF واحد</string>
+    <string name="merge_pick_doc_title">اختار مستند</string>
+    <string name="merge_pick_pages_title">اختار صفحات من «%1$s»</string>
+    <string name="merge_pick_pages_confirm">أضف %1$d صفحة</string>
+    <string name="merge_move_up">فوق</string>
+    <string name="merge_move_down">تحت</string>
+    <string name="merge_remove_item">إزالة</string>
+    <string name="merge_item_whole_doc">المستند كله (%1$d صفحة)</string>
+    <string name="merge_item_selected_pages">صفحات محددة: %1$s (%2$d صفحة)</string>
+    <string name="merge_preview_summary">الناتج: ملف PDF واحد من %1$d صفحة</string>
+    <string name="merge_action_button">ادمج واحفظ PDF</string>
+    <string name="merge_no_unlocked_docs">مفيش مستندات مفتوحة متاحة — افتح القفل الأول عشان تقدر تدمجها</string>
+    <string name="split_pick_doc_label">المستند اللي هيتقسم:</string>
+    <string name="split_choose_doc_button">اختار مستند</string>
+    <string name="split_change_doc_button">تغيير</string>
+    <string name="split_doc_pages_info">%1$s — %2$d صفحة</string>
+    <string name="split_no_multipage_docs">مفيش مستندات مفتوحة فيها أكتر من صفحة واحدة عشان تتقسم</string>
+    <string name="merge_split_mode_ranges">تقسيم بنطاقات الصفحات</string>
+    <string name="merge_split_mode_each_page">كل صفحة لوحدها</string>
+    <string name="split_ranges_label">اكتب نطاقات الصفحات (مثلاً 1-3، 4-6)</string>
+    <string name="split_ranges_hint">1-3، 4-6</string>
+    <string name="split_ranges_error_empty">اكتب نطاق واحد على الأقل زي 1-3، 4-6</string>
+    <string name="split_ranges_error_syntax">الصيغة مش مظبوطة في الجزء «%1$s» — استخدم رقم أو رقم-رقم</string>
+    <string name="split_ranges_error_order">بداية النطاق أكبر من نهايته في «%1$s»</string>
+    <string name="split_ranges_error_bounds">رقم الصفحة بره حدود المستند (من 1 إلى %1$d) في «%2$s»</string>
+    <string name="split_preview_header">هيتعمل %1$d ملفات PDF قبل الحفظ:</string>
+    <string name="split_preview_file_line">• %1$s (%2$d صفحة)</string>
+    <string name="split_action_button">قسّم واحفظ (%1$d ملف)</string>
+    <string name="merge_progress_title">جاري دمج الصفحات في PDF...</string>
+    <string name="split_progress_title">جاري تقسيم المستند...</string>
+    <string name="merge_split_progress_step">خطوة %1$d من %2$d</string>
+    <string name="merge_result_title">تم الدمج بنجاح</string>
+    <string name="split_result_title">تم التقسيم بنجاح</string>
+    <string name="merge_result_summary">اتعمل ملف واحد (%1$d صفحة) بحجم %2$s</string>
+    <string name="split_result_summary">اتعمل %1$d ملفات PDF بإجمالي %2$d صفحة وحجم %3$s</string>
+    <string name="merge_split_saved_downloads">تم الحفظ في التنزيلات أيضاً</string>
+    <string name="merge_split_share_all">مشاركة</string>
+    <string name="merge_split_error">مقدرناش نكمّل العملية — تأكد إن الصفحات موجودة</string>
+
+    <!-- Batch: Note on Page («ملاحظة على الصفحة») -->
+    <string name="page_note_action">ملاحظة على الصفحة</string>
+    <string name="page_note_edit_action">تعديل الملاحظة</string>
+    <string name="page_note_screen_title">ملاحظة على الصفحة</string>
+    <string name="page_note_hint">اسحب الملاحظة لمكانها على الصفحة، والملاحظة هتتطبع في التصدير</string>
+    <string name="page_note_input_label">نص الملاحظة</string>
+    <string name="page_note_input_placeholder">اكتب ملاحظتك هنا...</string>
+    <string name="page_note_size_label">حجم الخط:</string>
+    <string name="page_note_size_small">صغير</string>
+    <string name="page_note_size_medium">وسط</string>
+    <string name="page_note_size_large">كبير</string>
+    <string name="page_note_style_label">شكل الملاحظة:</string>
+    <string name="page_note_style_boxed">خلفية فاتحة</string>
+    <string name="page_note_style_bare">نص بدون خلفية</string>
+    <string name="page_note_undo_button">تراجع</string>
+    <string name="page_note_clear_button">مسح الملاحظة</string>
+    <string name="page_note_save_button">حفظ الملاحظة</string>
+    <string name="page_note_empty_error">اكتب نص الملاحظة الأول أو اضغط مسح لو عايز تشيلها</string>
+    <string name="page_note_saved_snackbar">تم حفظ الملاحظة على الصفحة</string>
+    <string name="page_note_removed_snackbar">تم مسح الملاحظة من الصفحة</string>
+    <string name="page_note_badge">عليه ملاحظة</string>
+
+    <!-- Batch: Share straight out, System Picker (Save in...), Print, Word with Images -->
+    <string name="share_direct_section_title">مشاركة مباشرة</string>
+    <string name="share_direct_pdf_chip">PDF</string>
+    <string name="share_direct_single_jpg_chip">JPG</string>
+    <string name="share_direct_multi_jpg_chip">عدة صور</string>
+    <string name="share_as_single_jpg">مشاركة كصورة JPG</string>
+    <string name="share_as_multiple_images">مشاركة كعدة صور (%1$d)</string>
+    <string name="share_single_page_jpg_chooser">مشاركة صفحة JPG</string>
+
+    <string name="save_as_action">احفظ في…</string>
+    <string name="save_as_dialog_title">احفظ في المكان اللي تختاره</string>
+    <string name="save_as_dialog_subtitle">اختر صيغة الحفظ، وهيفتحلك منتقي النظام تختار منه المجلد أو اسم الملف بنفسك.</string>
+    <string name="save_as_single_pdf">ملف PDF واحد (تختار مكانه واسمه)</string>
+    <string name="save_as_single_jpg">صورة JPG للصفحة الحالية / الأولى</string>
+    <string name="save_as_folder_jpgs">كل الصفحات كصور JPG في مجلد (%1$d)</string>
+    <string name="save_as_folder_pdfs">كل صفحة كـPDF منفصل في مجلد (%1$d)</string>
+    <string name="save_as_cancelled">تم إلغاء الحفظ — لم يتم حفظ أي ملف</string>
+    <string name="save_as_single_success">تم الحفظ باسم «%1$s» في: %2$s</string>
+    <string name="save_as_folder_success">تم حفظ %1$d ملفات في المجلد: %2$s</string>
+    <string name="save_as_folder_partial">تم حفظ %1$d من أصل %2$d ملفات في المجلد: %3$s</string>
+    <string name="save_as_error">تعذّر حفظ الملف في المكان المختار</string>
+    <string name="save_as_location_chosen_fallback">المكان الذي اخترته</string>
+    <string name="save_as_internal_storage">التخزين الداخلي</string>
+
+    <string name="print_service_unavailable">خدمة الطباعة غير متاحة على هذا الجهاز</string>
+
+    <string name="export_to_word_images">Word بالصور</string>
+    <string name="export_to_word_images_subtitle">يضع كل صفحة كصورة لحفظ الشكل — غير قابل للبحث أو التعديل كنص</string>
+    <string name="viewer_menu_word_images_desc">غير قابل للبحث أو التعديل كنص</string>
+    <string name="office_export_progress_word_images">جارٍ تجهيز ملف Word بالصور…</string>
+    <string name="office_export_page_image_progress">جارٍ تجهيز صورة الصفحة %1$d من %2$d…</string>
+    <string name="office_result_word_images_title">ملف Word بالصور جاهز</string>
+    <string name="office_result_word_images_note">كل صفحة محفوظة كصورة عشان تحافظ على الشكل الأصلي — الملف ده مينفعش تبحث جواه أو تعدل الكلام اللي جواه كنص.</string>
+
+    <!-- Batch: Open on Camera, Default Folder, Background Processing, Apply to a Batch -->
+    <!-- 1) Open straight on camera («افتح على الكاميرا») -->
+    <string name="open_camera_setting_title">افتح التطبيق على الكاميرا</string>
+    <string name="open_camera_setting_desc">لما تفعّله، التطبيق يفتح على شاشة المسح علطول أول ما تشغّله بدل الرئيسية (وفيه زر واضح للرجوع للرئيسية في أي وقت).</string>
+    <string name="open_camera_screen_title">الفتح على الكاميرا</string>
+    <string name="open_camera_screen_subtitle">جاري تجهيز الماسح الضوئي…</string>
+    <string name="open_camera_open_now_button">افتح الكاميرا</string>
+    <string name="open_camera_back_home_button">الرجوع للرئيسية</string>
+    <string name="open_camera_permission_denied_reason">التطبيق مفتحش على الكاميرا عشان صلاحية الكاميرا مرفوضة. اسمح للكاميرا من الإعدادات أو صوّر وقت ما تحب من زر الكاميرا.</string>
+    <string name="open_camera_open_settings_button">افتح الإعدادات</string>
+    <string name="open_camera_enabled_no_permission">اتفعّل الاختيار، بس محتاج تسمح بصلاحية الكاميرا عشان يفتح علطول المرة الجاية.</string>
+
+    <!-- 2) Default folder («المجلد الافتراضي») -->
+    <string name="default_folder_setting_title">المجلد الافتراضي</string>
+    <string name="default_folder_setting_desc">المجلد اللي تتحفظ فيه أي أوراق جديدة تمسحها تلقائياً</string>
+    <string name="default_folder_change_button">تغيير</string>
+    <string name="default_folder_dialog_title">اختار المجلد الافتراضي</string>
+    <string name="default_folder_root_label">بدون مجلد (المكتبة الرئيسية)</string>
+    <string name="default_folder_home_label">الحفظ التلقائي في: %1$s</string>
+    <string name="default_folder_updated_snackbar">المجلد الافتراضي بقى: %1$s</string>
+    <string name="default_folder_deleted_fallback">المجلد الافتراضي اتمسح أو اتأرشف، فالحفظ رجع للمجلد الرئيسي تلقائياً</string>
+
+    <!-- 3) Background processing («معالجة في الخلفية») -->
+    <string name="bg_channel_progress_name">عمليات شغالة في الخلفية</string>
+    <string name="bg_channel_progress_desc">إشعار مستمر بيعرض تقدم المهام الطويلة زي استخراج النص والتصدير والضغط</string>
+    <string name="bg_channel_result_name">نتايج العمليات المكتملة</string>
+    <string name="bg_channel_result_desc">إشعار لما العملية تخلص عشان تفتح النتيجة علطول</string>
+    <string name="bg_continue_in_background">كمّل في الخلفية</string>
+    <string name="bg_running_banner_cancel">إلغاء</string>
+    <string name="bg_notif_ocr_title">استخراج النص (OCR) — %1$s</string>
+    <string name="bg_notif_ocr_done_title">استخراج النص خلص</string>
+    <string name="bg_notif_ocr_done_body">اضغط عشان تشوف النص المستخرج من «%1$s»</string>
+    <string name="bg_notif_office_title">تجهيز ملف %1$s — %2$s</string>
+    <string name="bg_notif_office_done_title">ملف %1$s جاهز</string>
+    <string name="bg_notif_office_done_body">اضغط لمشاركة أو حفظ «%1$s»</string>
+    <string name="bg_notif_compress_title">ضغط PDF — %1$s</string>
+    <string name="bg_notif_compress_done_title">ضغط الـPDF خلص</string>
+    <string name="bg_notif_compress_done_body">اضغط لمعاينة النتيجة وحفظ «%1$s»</string>
+    <string name="bg_notif_zip_title">تجهيز أرشيف ZIP</string>
+    <string name="bg_notif_zip_done_title">ملف الـZIP جاهز</string>
+    <string name="bg_notif_zip_done_body">اضغط لفتح نتيجة «%1$s.zip»</string>
+    <string name="bg_notif_pdf_title">تجهيز PDF — %1$s</string>
+    <string name="bg_notif_pdf_done_title">ملف الـPDF جاهز</string>
+    <string name="bg_notif_pdf_done_body">اضغط لفتح أو مشاركة «%1$s»</string>
+    <string name="bg_notif_batch_title">طبّق على الكل (%1$d مستند)</string>
+    <string name="bg_notif_batch_done_title">انتهت العملية الجماعية</string>
+    <string name="bg_notif_batch_done_body">اتعمل %1$d من %2$d — اضغط للتفاصيل</string>
+    <string name="bg_notif_cancelled">تم إلغاء العملية</string>
+    <string name="bg_notif_failed_title">تعذر إكمال العملية</string>
+    <string name="bg_ocr_started_background">استخراج النص شغّال في الخلفية وهيجيلك إشعار لما يخلص</string>
+
+    <!-- 4) Apply to a batch («طبّق على الكل») -->
+    <string name="batch_apply_action">طبّق على الكل</string>
+    <string name="batch_apply_dialog_title">طبّق على الكل (%1$d مستند)</string>
+    <string name="batch_apply_cat_filter">فلتر</string>
+    <string name="batch_apply_cat_rotate">تدوير</string>
+    <string name="batch_apply_cat_compress">ضغط لحجم</string>
+    <string name="batch_apply_pick_filter_label">اختار الفلتر اللي يتطبّق على كل المستندات:</string>
+    <string name="batch_apply_pick_rotate_label">اختار زاوية التدوير:</string>
+    <string name="batch_apply_rotate_right_90">٩٠° يمين</string>
+    <string name="batch_apply_rotate_left_90">٩٠° شمال</string>
+    <string name="batch_apply_rotate_180">١٨٠°</string>
+    <string name="batch_apply_compress_note">هيعمل نسخة PDF مضغوطة جديدة لكل مستند من غير ما يلمس أو يمسح المستند الأصلي.</string>
+    <string name="batch_apply_start_button">ابدأ التنفيذ</string>
+    <string name="batch_apply_progress_title">جاري التطبيق على الكل…</string>
+    <string name="batch_apply_progress_count">تم %1$d من %2$d</string>
+    <string name="batch_apply_result_title">ملخص العملية الجماعية</string>
+    <string name="batch_apply_summary_headline">اتعمل %1$d من %2$d</string>
+    <string name="batch_apply_failures_header">مستندات متعملتش (%1$d):</string>
+    <string name="batch_apply_all_succeeded">كل المستندات المختارة اتنفذت بنجاح.</string>
+    <string name="batch_apply_op_filter_label">تطبيق فلتر «%1$s»</string>
+    <string name="batch_apply_op_rotate_label">تدوير %1$s</string>
+    <string name="batch_apply_op_compress_label">ضغط PDF لحجم %1$s</string>
+    <string name="batch_fail_locked">مقفول بكلمة سر — افتحه الأول</string>
+    <string name="batch_fail_no_pages">مفيهوش صفحات</string>
+    <string name="batch_fail_missing_files">ملف صفحة ناقص أو غير موجود على الجهاز</string>
+    <string name="batch_fail_corrupt_image">تعذّر قراءة صورة الصفحة</string>
+    <string name="batch_fail_compress_failed">تعذّر ضغط الملف إلى PDF</string>
+    <string name="batch_fail_compress_target_unreachable">الهدف (%1$s) أصغر من أقل حجم أمكن الوصول له (%2$s)</string>
+    <string name="batch_apply_save_all_downloads">احفظ الكل في التنزيلات</string>
+    <string name="batch_apply_share_all">مشاركة الكل</string>
+    <string name="batch_apply_saved_downloads_count">اتحفظ %1$d من %2$d ملف في التنزيلات</string>
+
+    <!-- Models on demand, Saved Defaults, Space Warnings -->
+    <string name="ocr_loading_models_line">بنجهّز بيانات العربي والإنجليزي للاستخراج…</string>
+    <string name="ocr_models_idle_note">بيانات اللغات بتتحمّل بس وقت ما تحتاج الاستخراج وبتتفرّغ من الذاكرة تلقائي بعد ما تخلص.</string>
+    <string name="saved_defaults_title">الإعدادات المحفوظة</string>
+    <string name="saved_defaults_desc">احفظ اختياراتك المعتادة (الفلتر، دقة التصدير، الصيغة، الضغط، واتجاه الصفحة) عشان تتطبق على طول من غير ما يسألك كل مرة</string>
+    <string name="saved_defaults_reset">رجّع الافتراضي</string>
+    <string name="saved_defaults_reset_toast">تم إرجاع الإعدادات للافتراضي</string>
+    <string name="saved_defaults_filter_label">الفلتر الافتراضي</string>
+    <string name="saved_defaults_resolution_label">دقة التصدير</string>
+    <string name="saved_defaults_res_low">خفيفة</string>
+    <string name="saved_defaults_res_standard">متوسطة</string>
+    <string name="saved_defaults_res_high">عالية</string>
+    <string name="saved_defaults_format_label">صيغة التصدير</string>
+    <string name="saved_defaults_format_pdf">PDF</string>
+    <string name="saved_defaults_format_jpg">JPG</string>
+    <string name="saved_defaults_compress_label">حجم الضغط</string>
+    <string name="saved_defaults_compress_none">بدون ضغط</string>
+    <string name="saved_defaults_orientation_label">اتجاه الصفحة</string>
+    <string name="saved_defaults_orient_auto">تلقائي</string>
+    <string name="saved_defaults_orient_portrait">عمودي</string>
+    <string name="saved_defaults_orient_landscape">أفقي</string>
+    <string name="saved_defaults_badge">افتراضي</string>
+    <string name="saved_defaults_compress_applied">اتضغط حسب اختيارك الافتراضي (%1$s)</string>
+    <string name="saved_defaults_compress_unreachable">مقدرناش نوصل لحجم %1$s بدون ما النص يبوظ — اتحفظ بأصغر حجم واضح (%2$s)</string>
+    <string name="space_warning_title">تحذير المساحة</string>
+    <string name="space_warning_message">المساحة الفاضية على الجهاز قليلة (%1$s ميجا بس). تحب تكمل ولا تلغي؟</string>
+    <string name="space_warning_continue">اكمّل</string>
+    <string name="export_space_insufficient">مساحة الجهاز مش كفاية للتصدير (المتبقي: %1$s ميجا، والمطلوب على الأقل: %2$s ميجا)</string>
+    <string name="space_warning_export_blocked_title">مفيش مساحة كافية للتصدير</string>
+
+    <!-- Usability batch: Help screen, Undo & Recent Actions, Inspection Mode -->
+    <string name="help_screen_title">مساعدة</string>
+    <string name="help_home_entry_label">مساعدة</string>
+    <string name="help_settings_card_title">مساعدة ودليل الاستخدام</string>
+    <string name="help_settings_card_desc">شرح سريع بالمصري لكل ميزة في التطبيق مع زر «جرّبها» يودّيك عليها على طول</string>
+    <string name="help_search_placeholder">دوّر في المساعدة (مثلاً: ضغط، OCR، أختام)…</string>
+    <string name="help_try_button">جرّبها</string>
+    <string name="help_empty_title">مفيش نتائج مطابقة</string>
+    <string name="help_empty_subtitle">جرّب كلمة تانية أو امسح البحث عشان تشوف كل الشروحات</string>
+    <string name="help_no_doc_yet_toast">لسه مفيش مستند غير مقفول عشان نجرب عليه الميزة دي — صوّر ورقة الأول</string>
+    <string name="help_zip_hint_toast">اختار مجلد أو حدّد كذا مستند واضغط «صدّر كـZIP»</string>
+
+    <string name="help_topic_scan_title">المسح</string>
+    <string name="help_topic_scan_desc">اضغط زر الكاميرا وصوّر الورقة والتطبيق هيظبط الحواف والميل لوحده.\nتقدر تصوّر أكتر من صفحة في نفس المستند أو تستورد صور أو PDF من جهازك.</string>
+    <string name="help_topic_scan_keywords">تصوير كاميرا ورق صفحات سكان مسح</string>
+
+    <string name="help_topic_filters_title">الفلاتر</string>
+    <string name="help_topic_filters_desc">من زر «تحرير» جوّه المستند جرّب ٨ فلاتر زي «مسح ضوئي» و«أبيض وأسود» و«سبورة».\nتقدر تطبّق الفلتر على صفحة واحدة أو على كل الصفحات، وكمان ترجع في التعديل بزرار «تراجع».</string>
+    <string name="help_topic_filters_keywords">فلتر تفتيح سبورة ابيض واسود تحسين اضاءة الوان</string>
+
+    <string name="help_topic_ocr_title">OCR (استخراج النص)</string>
+    <string name="help_topic_ocr_desc">بيطلّع الكلام العربي والإنجليزي من صورة الورقة بدون إنترنت باستخدام Tesseract، وتقدر تختار Gemini لو ضايف مفتاحك.\nالبيانات بتتحمّل بس وقت ما تحتاجه، وبعدين تقدر تراجع النص وتنسخه أو تحفظه.</string>
+    <string name="help_topic_ocr_keywords">استخراج نص كتابة قراءة كلام عربي انجليزي مراجعة</string>
+
+    <string name="help_topic_export_title">التصدير</string>
+    <string name="help_topic_export_desc">طلّع شغلك كـPDF أو JPG أو صورة طويلة أو Word أو Excel من زرار المشاركة جوّه المستند.\nتقدر تحفظ في التنزيلات أو تختار المكان بنفسك بـ«احفظ في…» أو تطبع على طول.</string>
+    <string name="help_topic_export_keywords">pdf jpg word excel حفظ مشاركة طباعة تنزيلات تصدير</string>
+
+    <string name="help_topic_case_title">القضية (ملف القضية)</string>
+    <string name="help_topic_case_desc">جمّع عدة مستندات غير مقفولة في ملف PDF واحد مترتّب بصفحة «فهرس الملف» تلقائي.\nتقدر تغيّر الترتيب قبل التصدير وتشوف أرقام الصفحات الحقيقية في الفهرس.</string>
+    <string name="help_topic_case_keywords">قضية ملف فهرس تجميع اوراق مرفقات</string>
+
+    <string name="help_topic_correspondence_title">دفتر المتابعة</string>
+    <string name="help_topic_correspondence_desc">سجّل الخطابات الصادرة والواردة بالرقم والتاريخ والجهة والموضوع وحالة الرد.\nبتشوف الإجمالي في لحظة وتقدر تطلّع الجدول كـPDF أو Excel.</string>
+    <string name="help_topic_correspondence_keywords">دفتر متابعة صادر وارد خطابات سجل رد</string>
+
+    <string name="help_topic_templates_title">قوالب المرور</string>
+    <string name="help_topic_templates_desc">قوالب جاهزة زي «محضر مرور على صيدلية» و«إنذار» و«محضر إتلاف» بحقول جاهزة وتوقيع بالإصبع.\nتقدر تحفظ المحاضر وتطبعها PDF أو تعمل قوالب جديدة خاصة بيك.</string>
+    <string name="help_topic_templates_keywords">قالب محضر مرور صيدلية انذار اتلاف نموذج</string>
+
+    <string name="help_topic_stamps_title">الأختام</string>
+    <string name="help_topic_stamps_desc">اعمل أختام نصية جاهزة زي «تم الاطلاع» و«صورة طبق الأصل» أو أي جملة بتكتبها كتير.\nاسحب الختم وكبّره ودوّره فوق الصفحة قبل ما يتحرق عليها نهائي.</string>
+    <string name="help_topic_stamps_keywords">ختم اختام تم الاطلاع صورة طبق الاصل توقيع</string>
+
+    <string name="help_topic_duplicates_title">المكرر</string>
+    <string name="help_topic_duplicates_desc">بيفحص المكتبة كلها بدون نت ويلقطلك الملفات أو الصور المتكررة حتى لو متصورة أو محفوظة تاني.\nبيقولّك كام مكرر ومساحتهم قد إيه، وتقدر تحذف نسخة أو تدوس «احتفظ بواحد بس».</string>
+    <string name="help_topic_duplicates_keywords">مكرر نسخ متشابهة مساحة تنظيف حذف</string>
+
+    <string name="help_topic_zip_title">ZIP</string>
+    <string name="help_topic_zip_desc">حوّل أي مجلد بكل اللي جواه أو تحديد متعدد لملف .zip واحد فيه كل الـPDF بأساميها الحقيقية.\nلو فيه مستندات مقفولة بيسألك تتخطاها، وبعد ما يخلص تقدر تحفظه أو تشاركه على طول.</string>
+    <string name="help_topic_zip_keywords">ضغط مجلد zip ملفات ارشيف تصدير مشاركة</string>
+
+    <string name="help_topic_compress_title">الضغط (ضغط لحجم معين)</string>
+    <string name="help_topic_compress_desc">قلّل حجم الـPDF لـ 1 أو 2 أو 5 أو 10 ميجا أو رقم تختاره بنفسك.\nبيتحفظ كملف جديد عشان الأصل ما يتلمسش، ولو الهدف أصغر من اللازم بيقولك بصراحة أقل حجم واضح.</string>
+    <string name="help_topic_compress_keywords">ضغط حجم ميجا تصغير pdf تقليل ملف</string>
+
+    <string name="undo_action">تراجع</string>
+    <string name="undo_done_snackbar">رجّعنا الخطوة السابقة بنجاح</string>
+    <string name="undo_unavailable_snackbar">مش ممكن التراجع عن العملية دي لأن الملف الأصلي مش موجود</string>
+    <string name="viewer_menu_recent_actions">آخر العمليات</string>
+    <string name="undo_history_dialog_title">آخر العمليات</string>
+    <string name="undo_history_dialog_subtitle">آخر ٥ عمليات تقدر تتراجع عنها على المستند ده</string>
+    <string name="undo_history_empty">لسه مفيش عمليات قابلة للتراجع على المستند ده</string>
+    <string name="undo_kind_delete_page">حذف صفحة</string>
+    <string name="undo_kind_filter_doc">تطبيق فلتر على المستند</string>
+    <string name="undo_kind_filter_page">تطبيق فلتر على صفحة</string>
+    <string name="undo_kind_rotate_page">تدوير صفحة</string>
+    <string name="undo_kind_smart_erase">مسح ذكي</string>
+    <string name="undo_kind_page_note">ملاحظة على الصفحة</string>
+    <string name="undo_msg_delete_page">اتحذفت صفحة %1$d</string>
+    <string name="undo_msg_filter_doc">اتطبّق فلتر «%1$s» على المستند</string>
+    <string name="undo_msg_filter_page">اتطبّق فلتر «%1$s» على صفحة %2$d</string>
+    <string name="undo_msg_filter_page_default">اترجع فلتر صفحة %1$d للافتراضي</string>
+    <string name="undo_msg_rotate_page">اتدوّرت صفحة %1$d</string>
+    <string name="undo_msg_smart_erase">اتطبّق المسح الذكي على صفحة %1$d</string>
+    <string name="undo_msg_page_note_saved">اتحفظت الملاحظة على صفحة %1$d</string>
+    <string name="undo_msg_page_note_removed">اتشالت الملاحظة من صفحة %1$d</string>
+    <string name="undo_label_delete_page">حذف صفحة %1$d</string>
+    <string name="undo_label_filter_doc">فلتر المستند: %1$s</string>
+    <string name="undo_label_filter_page">فلتر صفحة %1$d: %2$s</string>
+    <string name="undo_label_rotate_page">تدوير صفحة %1$d (%2$s)</string>
+    <string name="undo_label_rotate_right">٩٠° يمين</string>
+    <string name="undo_label_rotate_left">٩٠° شمال</string>
+    <string name="undo_label_smart_erase">مسح ذكي لصفحة %1$d</string>
+    <string name="undo_label_note_saved">إضافة/تعديل ملاحظة صفحة %1$d</string>
+    <string name="undo_label_note_removed">حذف ملاحظة صفحة %1$d</string>
+
+    <string name="inspection_mode_setting_title">وضع الفحص</string>
+    <string name="inspection_mode_setting_desc">بيسهّل الشغل بإيد واحدة: أزرار أكبر، خط أوضح، ترويسة مدمجة، وزرار «صوّر وكمّل» السريع</string>
+    <string name="inspection_mode_indicator">وضع الفحص شغّال</string>
+    <string name="inspection_mode_indicator_cd">وضع الفحص شغّال — اضغط لفتح الإعدادات</string>
+    <string name="inspection_quick_scan_continue">صوّر وكمّل</string>
+    <string name="inspection_camera_hint">لو ضغطت «صوّر وكمّل» هتفتح الكاميرا وترجع للمستند على طول عشان تكمل تصوير بسرعة</string>
+
+    <!-- Final batch: Real Dewarp & Real Table Detection -->
+    <string name="undo_kind_dewarp">تصحيح انحناء الورق</string>
+    <string name="undo_label_dewarp">تصحيح انحناء صفحة %1$d</string>
+    <string name="undo_msg_dewarp">اتصحح انحناء صفحة %1$d</string>
+
+    <string name="tool_dewarp_title">تصحيح انحناء الورق</string>
+    <string name="tool_dewarp_desc">تعديل انحناء صفحات الكتب أو الورق اللي متني جنب الكعب باستخدام منحنى السطور الفعلي</string>
+    <string name="dewarp_menu_action">تصحيح انحناء الورق</string>
+    <string name="dewarp_undo_action">تراجع عن تصحيح الانحناء</string>
+    <string name="dewarp_restored_message">رجّعنا الصفحة لشكلها قبل تصحيح الانحناء</string>
+    <string name="dewarp_no_document">لسه مفيش مستند غير مقفول لتصحيح الانحناء — صوّر ورقة الأول</string>
+    <string name="dewarp_analyzing">بنحلّل انحناء سطور الكلام في الصفحة…</string>
+    <string name="dewarp_preview_before">قبل</string>
+    <string name="dewarp_preview_after">بعد</string>
+    <string name="dewarp_show_lines_label">إظهار السطور المكتشفة</string>
+    <string name="dewarp_strength_label">قوة التصحيح: %1$d%%</string>
+    <string name="dewarp_meta_format">اتلقط %1$d سطر • أقصى انحناء ≈ %2$s%% من ارتفاع الصفحة</string>
+    <string name="dewarp_apply_button">طبّق على الصفحة</string>
+    <string name="dewarp_applying">بنطبّق التصحيح بدقة عالية…</string>
+    <string name="dewarp_apply_error">مقدرناش نطبّق التصحيح على الصفحة دي</string>
+    <string name="dewarp_already_flat_title">الصفحة مستقيمة أصلاً</string>
+    <string name="dewarp_already_flat_desc">السطور اللي اتلقطت في الصفحة مش منحنية بشكل يستاهل التعديل، فسيبنا الصفحة زي ما هي.</string>
+    <string name="dewarp_unreliable_title">مقدرناش نقيس الانحناء بدقة</string>
+    <string name="dewarp_unreliable_desc_small">الصورة صغيرة أوي عشان نقيس انحناء السطور بأمان.</string>
+    <string name="dewarp_unreliable_desc_lines">ملقيناش سطور كلام كفاية وواضحة بعرض الصفحة (لازم ٣ سطور على الأقل) — سيبنا الصفحة زي ما هي عشان منبوظهاش.</string>
+    <string name="dewarp_unreliable_desc_noisy">شكل السطور أو المحتوى غير منتظم وممكن يبوظ لو صحّحناه تلقائي — سيبنا الصفحة زي ما هي.</string>
+    <string name="dewarp_zero_strength_notice">اختار قوة تصحيح أكبر من 0% الأول</string>
+
+    <string name="tool_table_detect_title">كشف الجداول</string>
+    <string name="tool_table_detect_desc">استخراج جدول حقيقي من مربعات كلمات الـOCR وتصديره كـExcel حقيقي (كل خانة لوحدها) أو PDF</string>
+    <string name="table_detect_menu_action">كشف الجداول</string>
+    <string name="table_detect_ocr_button">كشف الجدول</string>
+    <string name="table_detect_no_document">لسه مفيش مستند غير مقفول لكشف الجداول — صوّر ورقة الأول</string>
+    <string name="table_detect_scanning">بندوّر على هيكل جدول حقيقي في الصفحة…</string>
+    <string name="table_detect_no_text_title">مفيش نص واضح في الصفحة</string>
+    <string name="table_detect_no_text_desc">استخراج النص ملقاش كلام مقروء في الصفحة دي، فمفيش جدول نقدر نطلّعه.</string>
+    <string name="table_detect_not_found_title">مفيش جدول واضح في الصفحة</string>
+    <string name="table_detect_not_found_desc">حلّلنا مواقع الكلمات ومالقيناش صفوف وأعمدة منتظمة تكوّن جدول حقيقي، فمعملناش جدول وهمي.</string>
+    <string name="table_detect_retry_button">جرّب تاني</string>
+    <string name="table_detect_meta_format">اتلقط جدول حقيقي: %1$d صف × %2$d عمود</string>
+    <string name="table_detect_edit_hint">اضغط على أي خانة عشان تعدّل الكلام لو فيه غلطة من الـOCR قبل التصدير</string>
+    <string name="table_detect_edit_cell_title">تعديل الخانة</string>
+    <string name="table_detect_cell_header_badge">عنوان</string>
+    <string name="table_detect_export_xlsx">تصدير Excel (.xlsx)</string>
+    <string name="table_detect_export_pdf">تصدير PDF كجدول</string>
+    <string name="table_detect_exporting">بنجهّز ملف الجدول…</string>
+    <string name="table_detect_xlsx_saved">اتحفظ ملف Excel (%1$s) — كل خانة في خليتها</string>
+    <string name="table_detect_pdf_saved">اتحفظ ملف PDF كجدول (%1$s)</string>
+    <string name="table_detect_export_error">حصلت مشكلة وإحنا بنصدّر ملف الجدول</string>
+    <string name="table_detect_sheet_name">جدول</string>
+    <string name="table_detect_pdf_title_format">%1$s — جدول صفحة %2$d</string>
+
+    <!-- Part 1: Hardware back double-press exit -->
+    <string name="back_press_again_to_exit">اضغط رجوع مرة أخرى للخروج</string>
+
+    <!-- Part 2: Home rework, inline search, All Tools, Grouped Tools, FAB Quick Add, Quick Review, Viewer Bottom Bar -->
+    <string name="home_search_compact_placeholder">ابحث في ملفاتك…</string>
+    <string name="home_inline_search_no_results">مفيش مستندات مطابقة للبحث</string>
+    <string name="home_inline_search_advanced">بحث متقدم وفلاتر في الملفات</string>
+    <string name="home_inline_search_count">%1$d نتيجة</string>
+
+    <string name="home_tile_qr">مسح QR</string>
+    <string name="home_tile_import_image">استيراد صورة</string>
+    <string name="home_tile_ocr">OCR</string>
+    <string name="home_tile_export">تصدير</string>
+    <string name="home_all_tools_button">كل الأدوات</string>
+    <string name="home_all_tools_subtitle">باقي أدوات المسح والورق الرسمي والتنظيم والتصدير</string>
+    <string name="all_tools_screen_title">كل الأدوات</string>
+    <string name="home_ocr_no_document">لسه مفيش مستند غير مقفول لاستخراج النص — صوّر ورقة الأول</string>
+    <string name="home_export_no_document">لسه مفيش مستند غير مقفول للتصدير — صوّر ورقة الأول</string>
+
+    <string name="tools_group_scan">مسح</string>
+    <string name="tools_group_official">ورق رسمي</string>
+    <string name="tools_group_organize">تنظيم</string>
+    <string name="tools_group_export">تصدير</string>
+    <string name="tool_ocr_title">استخراج النص (OCR)</string>
+    <string name="tool_ocr_desc">استخراج الكلام العربي والإنجليزي من آخر مستند بدون إنترنت أو عبر Gemini</string>
+    <string name="tool_help_title">مساعدة</string>
+    <string name="tool_help_desc">دليل سريع لاستخدام أدوات التطبيق وحل المشاكل الشائعة</string>
+
+    <string name="quick_add_fab_cd">إضافة مستند</string>
+    <string name="quick_add_sheet_title">إضافة جديدة</string>
+    <string name="quick_add_camera">كاميرا</string>
+    <string name="quick_add_camera_desc">صوّر ورقة أو عدة ورقات بالكاميرا</string>
+    <string name="quick_add_import_image">استيراد صورة</string>
+    <string name="quick_add_import_image_desc">اختار صورة أو أكتر من المعرض</string>
+    <string name="quick_add_import_pdf">استيراد PDF</string>
+    <string name="quick_add_import_pdf_desc">افتح ملف PDF كصفحات قابلة للتعديل</string>
+
+    <string name="quick_review_title">مراجعة سريعة</string>
+    <string name="quick_review_save">احفظ</string>
+    <string name="quick_review_share">شارك</string>
+    <string name="quick_review_continue_scan">كمّل مسح</string>
+    <string name="quick_review_full_edit">تحرير كامل</string>
+
+    <string name="viewer_bar_filter">فلتر</string>
+    <string name="viewer_bar_ocr_short">OCR</string>
+    <string name="viewer_bar_export">تصدير</string>
+    <string name="viewer_bar_note">ملاحظة</string>
+    <string name="viewer_bar_more">المزيد</string>
+    <string name="viewer_more_sheet_title">خيارات تانية</string>
+</resources>
+
+
+
